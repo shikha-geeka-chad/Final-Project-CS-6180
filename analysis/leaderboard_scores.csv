@@ -1,0 +1,11 @@
+key,label,role,submission_ref,public_mrr,private_mrr,local_note,code_file
+baseline,Baseline,baseline,59485871,0.531,0.364,Public 0.531 stack with a 4-of-4 neural rank-1 swap.,code/metric.py
+shortlist,Frozen shortlist,comparison,59682825,0.532,0.371,Best public score. Reranks a fixed top 25. Rank 1 stays unless neural scorers agree.,code/build_v17_gold.py
+repro,Shortlist reproduction,comparison,59669245,0.532,0.370,Same frozen-shortlist pipeline rebuilt with no extra blend.,code/metric.py
+gate,Rank-1 gate,negative,59595994,0.511,0.360,"Local NP holdout 7 correct and 0 wrong. Clean 459: 4 and 0. Still lost.",code/metric.py
+soup_gate,Soup plus gate,negative,59574079,0.515,0.362,Local NP holdout 8 correct and 0 wrong at a 0.10 margin.,code/metric.py
+pattern_a,Pattern A tail blend,negative,59620271,0.519,0.367,NP tail MRR 0.80753 to 0.80941. Rank 1 locked.,code/metric.py
+dreams_w25,DreamsFP w=0.25,negative,59766825,0.530,0.369,NP library MRR 0.7815 to 0.7915 on ranks 2-25. Rank 1 locked.,code/metric.py
+dreams_inside,DreamsFP inside fusion,negative,59785272,0.532,0.369,DreamsFP as 8 percent of the neon17 mix. Public tie. Private no gain.,code/metric.py
+dreams_w10,DreamsFP w=0.10,negative,59785293,0.532,0.370,Lighter tail blend. Ties the frozen shortlist on both boards.,code/metric.py
+v17,PubChem bridge,headline,59838012,0.519,0.398,Searches 106M PubChem for misses then scores them with four physics models.,code/ace_v17_ext.py
