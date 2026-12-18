@@ -1,0 +1,48 @@
+{
+  "evaluation": "same existing 200 identity-disjoint confirmation molecules; comparative development because this set was previously inspected",
+  "candidate_lists_identical": true,
+  "candidate_list_check": "same mass-window PubChem rows, deduplicated official keys, per molecule; asserted window rows, pool keys, and truth coverage are identical",
+  "truth_mass_window_coverage": 197,
+  "baseline_v1_fingerprint_only": {
+    "rank1": 4,
+    "top5": 11,
+    "top25": 37,
+    "top1000": 129,
+    "mrr25": 0.04477643941997488
+  },
+  "baseline_v1_fingerprint_plus_groups_rings": {
+    "rank1": 5,
+    "top5": 11,
+    "top25": 38,
+    "top1000": 132,
+    "mrr25": 0.04714824137215441
+  },
+  "hard_negative_finetune_fingerprint_only": {
+    "rank1": 8,
+    "top5": 13,
+    "top25": 43,
+    "top1000": 138,
+    "mrr25": 0.058484428560700595
+  },
+  "hard_negative_finetune_fingerprint_plus_groups_rings": {
+    "rank1": 6,
+    "top5": 14,
+    "top25": 42,
+    "top1000": 140,
+    "mrr25": 0.053295023088366734
+  },
+  "paired_vs_baseline_fingerprint_only": {
+    "top25_gains": 6,
+    "top25_losses": 0,
+    "rank1_gains": 4,
+    "rank1_losses": 0
+  },
+  "paired_vs_baseline_groups_rings": {
+    "top25_gains": 4,
+    "top25_losses": 0,
+    "rank1_gains": 1,
+    "rank1_losses": 0
+  },
+  "per_molecule_csv": "confirmation_per_molecule.csv",
+  "ranked_candidates": "rankings/selected_confirm/candidate_ranked_top1000.parquet"
+}

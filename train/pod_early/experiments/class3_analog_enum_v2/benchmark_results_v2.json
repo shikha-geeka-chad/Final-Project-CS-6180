@@ -1,0 +1,171 @@
+{
+  "experiment": "class3_analog_enum_v2",
+  "inference_only": true,
+  "training_performed": false,
+  "visible_test_used": false,
+  "v3_checkpoint_sha256": "e0bfa59d0b8b8261a568ec86d750f6905aa9b3360390a5b620e1eff62dd4987a",
+  "train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "reserved_key_sha256": "4dbcd2e14e1cef9cc027f3642e6a5bd66e39962d4f3852c56b7be9db14822087",
+  "fit_structure_count": 266155,
+  "reserved_keys_forbidden_as_seeds": 8040,
+  "seed_pool": {
+    "fit_train": 266155,
+    "coconut_added": 436359,
+    "allowed_unique": 702514
+  },
+  "cohort_identity_counts": {
+    "Untouched Reserved \u2014 Conservative NP": 13,
+    "Untouched Reserved \u2014 Spectraverse": 295,
+    "Slice A \u2014 Enveda Bruker timsTOF NP": 93,
+    "Confirmation 200 \u2014 Synthetic": 200
+  },
+  "base_rule_count": 24,
+  "two_step_rule_count": 10,
+  "routes_total": 34,
+  "two_step_rules": [
+    {
+      "name": "+2O",
+      "delta_mass_da": 31.98983,
+      "ops": [
+        "add_O",
+        "add_O"
+      ]
+    },
+    {
+      "name": "+2CH2",
+      "delta_mass_da": 28.0313,
+      "ops": [
+        "add_CH2",
+        "add_CH2"
+      ]
+    },
+    {
+      "name": "+O+CH2",
+      "delta_mass_da": 30.010565,
+      "ops": [
+        "add_O",
+        "add_CH2"
+      ]
+    },
+    {
+      "name": "-2O",
+      "delta_mass_da": -31.98983,
+      "ops": [
+        "del_O",
+        "del_O"
+      ]
+    },
+    {
+      "name": "-2CH2",
+      "delta_mass_da": -28.0313,
+      "ops": [
+        "del_CH2",
+        "del_CH2"
+      ]
+    },
+    {
+      "name": "-O-CH2",
+      "delta_mass_da": -30.010565,
+      "ops": [
+        "del_O",
+        "del_CH2"
+      ]
+    },
+    {
+      "name": "+CH2-O",
+      "delta_mass_da": -1.9792649999999998,
+      "ops": [
+        "add_CH2",
+        "del_O"
+      ]
+    },
+    {
+      "name": "+O-CH2",
+      "delta_mass_da": 1.9792649999999998,
+      "ops": [
+        "add_O",
+        "del_CH2"
+      ]
+    },
+    {
+      "name": "+O+H2",
+      "delta_mass_da": 18.010565,
+      "ops": [
+        "add_O",
+        "add_H2"
+      ]
+    },
+    {
+      "name": "+CH2+H2",
+      "delta_mass_da": 16.0313,
+      "ops": [
+        "add_CH2",
+        "add_H2"
+      ]
+    }
+  ],
+  "seed_shift_window_ppm": 15,
+  "product_mass_window_ppm": 10,
+  "top_unique_seeds_per_spectrum": 60,
+  "per_shift_quota_unique_seed": 1,
+  "convergence_definition": "unique seed InChIKey14 with at least one canonicalized route to a candidate across any query spectrum; repeated routes from the same seed count once",
+  "sum_seed_cosine_definition": "sum of each distinct supporting seed's mean V3 cosine across query spectra in which it generated the candidate",
+  "candidate_score": "mean target V3 cosine + 0.30 * best distinct-seed mean cosine + 0.05 * log(1 + num_converging_seeds)",
+  "oracle_run": false,
+  "cohorts": [
+    {
+      "cohort": "Untouched Reserved \u2014 Conservative NP",
+      "structures": 13,
+      "queryable_structures": 12,
+      "truth_generated": 8,
+      "rank1": 0,
+      "top5": 2,
+      "top25": 4,
+      "mrr25": 0.08333333333333333,
+      "mean_generated_candidates": 2111.769230769231
+    },
+    {
+      "cohort": "Untouched Reserved \u2014 Spectraverse",
+      "structures": 295,
+      "queryable_structures": 295,
+      "truth_generated": 104,
+      "rank1": 16,
+      "top5": 39,
+      "top25": 58,
+      "mrr25": 0.08777694947511584,
+      "mean_generated_candidates": 3171.240677966102
+    },
+    {
+      "cohort": "Slice A \u2014 Enveda Bruker timsTOF NP",
+      "structures": 93,
+      "queryable_structures": 93,
+      "truth_generated": 70,
+      "rank1": 16,
+      "top5": 23,
+      "top25": 42,
+      "mrr25": 0.21812293047345088,
+      "mean_generated_candidates": 2260.8494623655915
+    },
+    {
+      "cohort": "Confirmation 200 \u2014 Synthetic",
+      "structures": 200,
+      "queryable_structures": 200,
+      "truth_generated": 1,
+      "rank1": 0,
+      "top5": 0,
+      "top25": 1,
+      "mrr25": 0.00021739130434782607,
+      "mean_generated_candidates": 793.135
+    }
+  ],
+  "runtime_seconds": 53703.203367954,
+  "peak_gpu_memory_bytes": 106467840,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "notes": [
+    "The exhaustive structural oracle is skipped. Truth coverage is measured only for candidates generated from the shift-aware top-60 retrieved seeds.",
+    "Seed quotas reserve up to one distinct seed for each of the 34 shift routes, then fill remaining unique slots by global V3 seed cosine.",
+    "2-step transformations are applied sequentially in the declared order; intermediate and final exact masses are checked before tautomer canonicalization.",
+    "Candidates are deduplicated by official tautomer-normalized InChIKey14. Raw canonical-SMILES and official-key results are cached.",
+    "Class 3 V1 and NP cohorts were previously inspected; all metrics are development results, not untouched validation."
+  ]
+}

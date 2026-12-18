@@ -1,0 +1,21 @@
+{
+  "experiment": "class2_dual_encoder_v4_np_balanced",
+  "initialized_from": "/workspace/SMILES/experiments/class2_dual_encoder_pubchem_v3/selected.pt",
+  "initial_checkpoint_sha256": "e0bfa59d0b8b8261a568ec86d750f6905aa9b3360390a5b620e1eff62dd4987a",
+  "training_data_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "prepared_data_audit_sha256": "f0051669a16dcd70734dde064dcc538e27b88b2b8912c775309300dfc32cf8f7",
+  "reserved_key_sha256": "4dbcd2e14e1cef9cc027f3642e6a5bd66e39962d4f3852c56b7be9db14822087",
+  "fit_structures": 49494,
+  "scheduled_spectrum_rows": 1067686,
+  "epochs": 1,
+  "batch_size": 192,
+  "loss": "V3 margin InfoNCE + 0.5 same-formula residual + 0.1 duplicate-masked in-batch + 0.05 fingerprint BCE",
+  "negative_source": "up to six V3 source-1 same-formula PubChem cache negatives, excluding all COCONUT and reserved keys",
+  "backbone_learning_rate": 2e-05,
+  "structure_and_projection_learning_rate": 5e-05,
+  "minimum_learning_rate": 5e-06,
+  "schedule": "one shuffled pass over all selected NP rows plus a frozen 20% Enveda-180 anchor share; every scheduled row once",
+  "development_or_final_used_for_fit": false,
+  "confirmation_cohort_used_for_selection": false,
+  "seed": 20261110
+}

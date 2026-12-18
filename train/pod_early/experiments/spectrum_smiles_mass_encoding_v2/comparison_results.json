@@ -1,0 +1,75 @@
+{
+  "denominator": 300,
+  "same_official_structure_keys_and_query_spectra": true,
+  "same_candidate_budget": "32 beams for each of 1,937 development spectra",
+  "same_scoring": "official key, mean length-normalized SMILES likelihood across all query spectra, \u00b110 ppm query-derived mass, top 25",
+  "v1": {
+    "next_token_nll": 0.4792788359181631,
+    "raw_generated_strings": 61984,
+    "rdkit_parseable_strings": 61948,
+    "rdkit_parseable_percent": 99.94192049561177,
+    "molecules_with_mass_compatible_candidate": 83,
+    "correct_structure_generated_anywhere": 1,
+    "correct_at_rank1": 1,
+    "correct_within_rank5": 1,
+    "correct_within_rank25": 1,
+    "mrr_at_25": 0.0033333333333333335
+  },
+  "v2": {
+    "next_token_nll": 0.3863030772123376,
+    "raw_generated_strings": 61984,
+    "rdkit_parseable_strings": 61509,
+    "rdkit_parseable_percent": 99.23367320598864,
+    "molecules_with_mass_compatible_candidate": 232,
+    "correct_structure_generated_anywhere": 38,
+    "correct_at_rank1": 13,
+    "correct_within_rank5": 26,
+    "correct_within_rank25": 37,
+    "mrr_at_25": 0.05979645262145262
+  },
+  "distinct_generated_keys_per_molecule": {
+    "v1_mean": 127.08333333333333,
+    "v2_mean": 149.89,
+    "v1_median": 119.0,
+    "v2_median": 143.5
+  },
+  "paired_changes": {
+    "correct_generated_in_pool": {
+      "gained": 37,
+      "lost": 0,
+      "both": 1,
+      "neither": 262
+    },
+    "mass_compatible_distinct_keys": {
+      "gained": 162,
+      "lost": 13,
+      "both": 70,
+      "neither": 55
+    },
+    "correct_rank_at_25": {
+      "gained": 36,
+      "lost": 0,
+      "both": 1,
+      "neither": 263
+    },
+    "correct_within_rank1": {
+      "gained": 12,
+      "lost": 0,
+      "both": 1,
+      "neither": 287
+    },
+    "correct_within_rank5": {
+      "gained": 25,
+      "lost": 0,
+      "both": 1,
+      "neither": 274
+    }
+  },
+  "mrr_per_molecule": {
+    "improved": 36,
+    "worsened": 0,
+    "unchanged": 264,
+    "mean_gain": 0.056463119288119284
+  },
+  "final_holdout_used": false
+}

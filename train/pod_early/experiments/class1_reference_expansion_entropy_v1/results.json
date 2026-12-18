@@ -1,0 +1,60 @@
+{
+  "protocol": "all eligible source references for every identity in the frozen cross-library corpus; original cosine chooses best reference per candidate; weighted entropy rescoring on cosine top 50; one selected query spectrum and original query aggregation",
+  "identity_count": 2567,
+  "eligible_uncapped_reference_rows": 709208,
+  "capped_reference_rows": 98124,
+  "additional_reference_rows": 611084,
+  "mass_window_reference_pair_comparisons": 209488,
+  "newly_matchable_truth_cohort_count": 41,
+  "newly_matchable_truths_in_cosine_top50": 40,
+  "newly_matchable_truths_in_entropy_top25": 40,
+  "newly_matchable_truths_rank1": 36,
+  "baseline_entropy": {
+    "mrr_at_25": 0.9357985443980769,
+    "rank1": 2340,
+    "top25": 2495,
+    "cosine_top50_candidate_recall": 2496
+  },
+  "expanded_entropy": {
+    "mrr_at_25": 0.9699964516287073,
+    "rank1": 2461,
+    "top5": 2529,
+    "top25": 2536,
+    "cosine_top50_candidate_recall": 2536
+  },
+  "paired_changes": {
+    "mrr_delta": 0.03419790723063043,
+    "rank1_gains": 137,
+    "rank1_losses": 16,
+    "top25_gains": 41,
+    "top25_losses": 0
+  },
+  "wrong_candidate_strength": {
+    "queries_max_wrong_score_increased": 1277,
+    "mean_max_wrong_score_delta": 0.04610466938026839,
+    "median_max_wrong_score_delta": 0.0,
+    "mean_additional_wrong_keys_in_cosine_top50": 0.24503311258278146,
+    "queries_with_new_wrong_keys_in_cosine_top50": 484,
+    "total_new_wrong_keys_in_cosine_top50": 629
+  },
+  "runtime_seconds": 44.03061450878158,
+  "peak_rss_mb": 1837.01171875,
+  "source_hashes": {
+    "train_parquet": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+    "cross_library_rows": "7f4f161940ececf86cb5c42fd7e77de4b9564af2f7993829c968a920f2555e4c",
+    "confirm_tasks": "75b95530f8544b9e5f090216c0591414684faf1c7c5d0069dc91aa1a8fed982b",
+    "capped_reference_bank": "98859e44080dff2df362451a2f97259b2cc2c5dfb2642c7cf30096da59e80a5e"
+  },
+  "checks": {
+    "all_confirmation_query_tasks_preserved": true,
+    "old_capped_rows_subset_of_expanded": true,
+    "same_query_count_one_each": true,
+    "capped_entropy_rank_rebuild_matches_saved": 2567,
+    "capped_entropy_rank_rebuild_exact_fraction": 1.0
+  },
+  "note": "Comparative development result; confirmation identities were previously evaluated. Expanded reference coverage can improve candidate availability without guaranteeing final rank improvements.",
+  "newly_matchable_truths_not_in_expanded_cosine_top50": 1,
+  "new_truth_keys_not_in_expanded_cosine_top50": [
+    "UJOBWOGCFQCDNV"
+  ]
+}

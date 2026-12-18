@@ -1,0 +1,66 @@
+{
+  "group_order": [
+    "alcohol",
+    "aromatic_ring",
+    "amine",
+    "carboxylic_acid"
+  ],
+  "source_row_assignments_sha256": "98df3125d32bd87afca3ecb99f5681217caf6b10c24ad86df077d0d86d03e020",
+  "split_freeze_sha256": "a61153d18e46b97819c2f12920f55663d4821e17c8492fb27867d93182c516ea",
+  "pattern_code_sha256": "c6f41a798243152517ac02931598851806255bda053131ee05adee6ce42e0d2a",
+  "group_labels_sha256": "047803c10bba79cc4088d405986165a008c71f97e7b1269334be555c674ff20c",
+  "group_label_known_sha256": "66741c050cefd17fa88eb314a368691c529fa8ef1aa8ab87fb8f317328e70dc4",
+  "labeled_spectrum_rows": {
+    "train": 2337266,
+    "development": 1937
+  },
+  "labeled_unique_structure_keys": {
+    "train": 266155,
+    "development": 300
+  },
+  "positive_spectrum_rows": {
+    "train": {
+      "alcohol": 476609,
+      "aromatic_ring": 2016274,
+      "amine": 665520,
+      "carboxylic_acid": 403499
+    },
+    "development": {
+      "alcohol": 147,
+      "aromatic_ring": 1875,
+      "amine": 490,
+      "carboxylic_acid": 202
+    }
+  },
+  "keys_with_conflicting_labels_across_source_smiles": {
+    "train": 358
+  },
+  "conflicting_key_examples": {
+    "train": [
+      "AEFLXCNQYVDNFY",
+      "AHLAVTICAUSHAX",
+      "AKNOBNBLSYESBR",
+      "AMHOAZHBZTUXEP",
+      "AOAYAKUYKWFDSV",
+      "AQKCJDFMDAPELP",
+      "AQTRKSDJZXKQBA",
+      "ARZWATDYIYAUTA",
+      "ASUCSHXLTWZYBA",
+      "ATCGGEJZONJOCL",
+      "AVPFQYZAGYJGCG",
+      "AWSOOWXVUHIAKI",
+      "AXFSQNOERPOWQC",
+      "AXGRHHHDHKEESL",
+      "AYEKOFBPNLCAJY",
+      "AYGRUKWONNZYSF",
+      "AZYZLJLXSUKDDV",
+      "BAPAICNRGIBFJT",
+      "BBSRHOHIYMGKJH",
+      "BCOOSBAZNPOHJV"
+    ]
+  },
+  "unique_smiles_parsed": 269185,
+  "final_holdout_labels_materialized": false,
+  "all_training_rows_retained": true,
+  "seconds": 58.64012299501337
+}

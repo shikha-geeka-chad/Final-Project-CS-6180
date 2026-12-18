@@ -1,0 +1,109 @@
+{
+  "experiment": "class2_dual_encoder_v4_np_balanced",
+  "artifacts": {
+    "README.md": {
+      "sha256": "c3a3d1e0f0da6ee7e0e802d2f2db5e86efce69afbac9f9ead33f02a22fb31ba4",
+      "bytes": 7657
+    },
+    "prepare_v4_data.py": {
+      "sha256": "795afdbf59eadf8d735370e509a08ee04ce1292c406b07c15eb2033fc057731c",
+      "bytes": 8391
+    },
+    "train_v4.py": {
+      "sha256": "332ac1c3f88a5486ee783d0bd916076376d8c83246130effbec75cea609955c6",
+      "bytes": 10969
+    },
+    "evaluate_confirmation.py": {
+      "sha256": "7808cd34e45e930bbdfcfe53b464b0c3306238ce5def4ed45fd12fe7fa00a167",
+      "bytes": 6998
+    },
+    "evaluate_np_slice_a.py": {
+      "sha256": "6dfc19e5f982dac9b1648ce26a5c5652cb5dc7234e53309fd50cdc4eadcbfc3a",
+      "bytes": 10322
+    },
+    "train_config.json": {
+      "sha256": "139c998a70b5be5b2577739dcf3ee0a4370ecaec33735bf116d963f541142548",
+      "bytes": 1246
+    },
+    "data_audit.json": {
+      "sha256": "f0051669a16dcd70734dde064dcc538e27b88b2b8912c775309300dfc32cf8f7",
+      "bytes": 2027
+    },
+    "training_history.json": {
+      "sha256": "c163a1c30308449f28e994a49f746c5d94e5b9c6224cc817cc52d5ea55470e32",
+      "bytes": 3912
+    },
+    "training_runtime.json": {
+      "sha256": "f58ad8d91e161ce1fd5da8e27658b759c4bb6829fcff4d1c813ffff7ed71eb08",
+      "bytes": 214
+    },
+    "latest.pt": {
+      "sha256": "43849acb63a18d1c5cfee1f7ff38f98172a2510e14635ea7016d92fab3abea13",
+      "bytes": 64325451
+    },
+    "selected.pt": {
+      "sha256": "5816ad820ed6a84568a1832516dd2907b3d0cc158a5ec8e8ab88e59aaf10fcea",
+      "bytes": 21729913
+    },
+    "np_fit_structure_indices.npy": {
+      "sha256": "d86dc6e7149e39bdfec5afb1f82cf3da01fc7362b3ddfb36dabd6882c6508bf8",
+      "bytes": 198104
+    },
+    "fit_np_identity_keys.npy": {
+      "sha256": "c2324d4176536ba8c820b5b87c6198b152cd7931a3f3372dbe7d608619d88aa9",
+      "bytes": 2771792
+    },
+    "np_balanced_training_rows.npy": {
+      "sha256": "76ea444a6c26c1390a68bc553778c7cf4c683c27c7cf80db79fb98dd4104327f",
+      "bytes": 8541616
+    },
+    "np_rows.parquet": {
+      "sha256": "6484b6236bc46d1f70c12320b05722a8bbbb8540828359d26e389b72ec65fe23",
+      "bytes": 3698564
+    },
+    "anchor_rows.parquet": {
+      "sha256": "9eebdfea7d7e0bda8592e910559acaa3fe36ccea30d87a34c8278f4d0da013c0",
+      "bytes": 1132732
+    },
+    "synthetic_non_coconut_negative_graph_ids.npy": {
+      "sha256": "8945d68f9b5d31a868d95cce95885782be7e7df56485fed5cf315464ed88cb48",
+      "bytes": 6397448
+    },
+    "synthetic_negative_valid_mask.npy": {
+      "sha256": "aaf109ebb50f82f5b02d3fec5cdc869413dea54ccdbd88c2df442997923a2639",
+      "bytes": 1599458
+    },
+    "confirmation_results_v4.json": {
+      "sha256": "6877aa62bb5602b1c19251746f6b86b43d6724d9db7ee10ffb2cca108f22078b",
+      "bytes": 1089
+    },
+    "confirm_candidate_scores_v4.parquet": {
+      "sha256": "7354ddc3b301c85186841c7aa48ad1878ea22569d960facf146bb181fd9bade4",
+      "bytes": 46136396
+    },
+    "confirm_per_molecule_v4.csv": {
+      "sha256": "4deb2ecc5e11016626ed0f065515aac63086909d5ebf50ac3b0326ca30dddd51",
+      "bytes": 11131
+    },
+    "confirm_top25_v4.parquet": {
+      "sha256": "ed33728109d45fdca26bb8700b5b0520b7b4156e8e6d89fb9b5a20bf3baef08b",
+      "bytes": 134210
+    },
+    "slice_a_fullpool_results_v4.json": {
+      "sha256": "d786ca3123e292e46fc1fb7bc433ee7aeac36e0b4b9abe39f594d74078e63a2f",
+      "bytes": 1580
+    },
+    "slice_a_fullpool_results_v4.parquet": {
+      "sha256": "269f4ff3983b3b1c6fad0438328afce38969242118e5a4a616cfff7828f7354d",
+      "bytes": 9821
+    },
+    "slice_a_fullpool_top25_v4.parquet": {
+      "sha256": "243395db23348484dd1d2cbe70deea31e042e0b005a5a0d8d38b4967f2987de5",
+      "bytes": 87119
+    },
+    "slice_a_fullpool_candidate_scores_v4.parquet": {
+      "sha256": "96fd2338e6146a8dbda9ce27f0aa3f1c87e11fc9e52931192ebde67c1e7d41ae",
+      "bytes": 17473623
+    }
+  }
+}

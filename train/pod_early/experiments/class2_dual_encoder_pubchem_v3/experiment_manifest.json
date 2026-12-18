@@ -1,0 +1,168 @@
+{
+  "experiment": "class2_dual_encoder_pubchem_v3",
+  "created_utc_date": "2026-11-04",
+  "training_completed": true,
+  "evaluation_scope": "previously inspected confirmation development cohort; not fresh validation",
+  "visible_test_used": false,
+  "final_holdout_used": false,
+  "files": {
+    "code": {
+      "train.py": {
+        "present": true,
+        "sha256": "33b0fa53f39b3f0c2de3abedd17d892a40529bbf9f01c357913633c42513e0d3",
+        "bytes": 12946
+      },
+      "model.py": {
+        "present": true,
+        "sha256": "27cfbd2c6abe5dad03584e436aa1aa92713c53baf5b232d2e234b4d9da90e182",
+        "bytes": 688
+      },
+      "evaluate_confirmation_v3.py": {
+        "present": true,
+        "sha256": "ada9909a4008b9a265a77654904a5a861c8d412d30ec7977b3c3720e6550c723",
+        "bytes": 8780
+      },
+      "mine_same_formula_v3_negatives.py": {
+        "present": true,
+        "sha256": "e7624f6f7e7be8c4bb34760eccb74e7df1611a4728e706edf57a34f9a7d801b0",
+        "bytes": 13853
+      },
+      "verify_negative_table.py": {
+        "present": true,
+        "sha256": "f68fe421ab04f2ff4c7c1c9c3b085e1dfc36b241f85c2cb440551f4522175839",
+        "bytes": 3311
+      }
+    },
+    "configuration": {
+      "README.md": {
+        "present": true,
+        "sha256": "cad378acab7f4a847bacc85f865781b98292df49a8b09989b06f2b96b6cd4f35",
+        "bytes": 8144
+      },
+      "train_config.json": {
+        "present": true,
+        "sha256": "64f6540e9856415b00bc53ba81614a6c2b55566b53f10cda32d9da047fa0d2b2",
+        "bytes": 2430
+      },
+      "negative_mining_manifest.json": {
+        "present": true,
+        "sha256": "25e6dbae5230f196e86289520332c40e6161a1b5343361b5fbeac2e8e5ef2396",
+        "bytes": 3386
+      },
+      "formula_cache_manifest.json": {
+        "present": true,
+        "sha256": "99adfb743ff7d67631e92b6694b7e30e11f4bbfb3989f42f071719bc6de34a56",
+        "bytes": 881
+      },
+      "same_formula_candidate_support_audit.json": {
+        "present": true,
+        "sha256": "2b001d9dd359e4fcca1cf3108f82aed1ba0e4625c9619e6a41d12faa865dbd90",
+        "bytes": 1759
+      }
+    },
+    "inputs": {
+      "data/train.parquet": {
+        "present": true,
+        "sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+        "bytes": 3033286496
+      },
+      "experiments/class2_dual_encoder_pubchem_v2/selected.pt": {
+        "present": true,
+        "sha256": "77403b07f7b8d76a67b262ad768b028d61374bf5c001a1e137429cd085d7c1cd",
+        "bytes": 21755321
+      },
+      "experiments/class2_dual_encoder_pubchem_v2/training_graph_cache_manifest.json": {
+        "present": true,
+        "sha256": "363db6b56c1610a5ff720d3a8b2d6d696b114cdc1bfcbda0167bc268fa1ea494",
+        "bytes": 1872
+      },
+      "experiments/spectrum_smiles_group_supervision_v3/split_freeze.json": {
+        "present": true,
+        "sha256": "a61153d18e46b97819c2f12920f55663d4821e17c8492fb27867d93182c516ea",
+        "bytes": 1174
+      },
+      "experiments/class2_spectrum_structure_hard_negative_pubchem_v1/reserved_identity_keys.npy": {
+        "present": true,
+        "sha256": "4dbcd2e14e1cef9cc027f3642e6a5bd66e39962d4f3852c56b7be9db14822087",
+        "bytes": 112688
+      },
+      "experiments/class2_dual_encoder_pubchem_v1/confirm_candidate_windows.parquet": {
+        "present": true,
+        "sha256": "00b57d535392b8d95385dbebdbf73c885e6e067a7ddd27bc15e499cbe29224ac",
+        "bytes": 25772862
+      }
+    },
+    "outputs": {
+      "selected.pt": {
+        "present": true,
+        "sha256": "e0bfa59d0b8b8261a568ec86d750f6905aa9b3360390a5b620e1eff62dd4987a",
+        "bytes": 21756537
+      },
+      "latest.pt": {
+        "present": true,
+        "sha256": "ed2902053d71f367b99a9c5dfe3bb20585b6ea2d3e50d89995147bf6219da93e",
+        "bytes": 64352011
+      },
+      "training_history.json": {
+        "present": true,
+        "sha256": "7c94bceaff664c24f24a69a977185b703322951936b444514707458224b663c0",
+        "bytes": 24264
+      },
+      "training_runtime.json": {
+        "present": true,
+        "sha256": "734a3e932b0d606a1d2bd2d8379a6c02b12b98f10d73c60e530ea47ede68cf7b",
+        "bytes": 163
+      },
+      "negative_table_verification.json": {
+        "present": true,
+        "sha256": "a506e7f9b3d08a8eb2a44aa5cc3e865fa86143bdf59e190de6b283cd82c390db",
+        "bytes": 596
+      },
+      "confirm_candidate_embeddings_v3.fp16.npy": {
+        "present": true,
+        "sha256": "dae3b2a4d8e606b3bd2bcfff3c0d5f0c1589c2aa138eb8c352bf01e388d7d0f5",
+        "bytes": 1158460544
+      },
+      "confirm_candidate_scores_v3.parquet": {
+        "present": true,
+        "sha256": "929d866d6f1ccae54ecc3479e36cd4d982c671e10721d7b79f1615ae46a3a435",
+        "bytes": 56354807
+      },
+      "confirm_ranked_predictions_top100_v3.parquet": {
+        "present": true,
+        "sha256": "7ae44d950d1824d9cc15acb7af757a016ea8f97dcda5b1d78b6fb642cef490c4",
+        "bytes": 658770
+      },
+      "confirm_per_molecule_ranks_v3.csv": {
+        "present": true,
+        "sha256": "85526929595c1a3781f0910f7cf80633f357a93853654074ac1f891ae29f56f0",
+        "bytes": 5579
+      },
+      "confirmation_results_v3.json": {
+        "present": true,
+        "sha256": "e8b2647cbbf92c2bf1dce5fe29b39e33caea32515d681aa2bdc661c8896712cd",
+        "bytes": 2342
+      },
+      "same_formula_v3_error_analysis.json": {
+        "present": true,
+        "sha256": "8280d9ec1a95153040a868afa0b08a9c243095690fa8ebba0a471baa2dacbcb0",
+        "bytes": 3666
+      },
+      "same_formula_v3_error_analysis.csv": {
+        "present": true,
+        "sha256": "d6bd910cfca40ab45f3813e4752d3d0f6372b6c8485b3717548db50786d3b954",
+        "bytes": 4603
+      },
+      "catalog_prior_same_formula_diagnostic.json": {
+        "present": true,
+        "sha256": "0dafa644fc0a7d56d0e7f34bc3bd70e1ee8e13d89c12c1c6c6129702acd6a949",
+        "bytes": 1873
+      },
+      "confirmation_v2_v3_blend_03_07.json": {
+        "present": true,
+        "sha256": "f3c65fb206bdcbcb2d6054b57b4c68bd684c715ded24808b60a20cf5bfcd735f",
+        "bytes": 228
+      }
+    }
+  }
+}

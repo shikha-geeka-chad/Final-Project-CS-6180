@@ -1,0 +1,45 @@
+{
+  "architecture": "mass-aware V2 4-layer Transformer encoder, initialized from frozen V2 encoder; decoder omitted",
+  "pretrained_checkpoint_sha256": "8b7d48895644edc961e850200828ce948f9e7c60bf1afa788253a033ad720ba3",
+  "mass_periods_da": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "Morgan": {
+    "radius": 2,
+    "fpSize": 512,
+    "includeChirality": false,
+    "official_tautomer_canonicalization": true
+  },
+  "heads": {
+    "fingerprint_logits": 512,
+    "ring_count_classes": 48,
+    "chemical_group_logits": 4
+  },
+  "ring_targets": "total/aromatic/aliphatic ring counts, clipped to 15; 15 means 15 or more",
+  "group_order": [
+    "alcohol",
+    "aromatic_ring",
+    "amine",
+    "carboxylic_acid"
+  ],
+  "loss": "mean BCE fingerprint + 0.1 * mean categorical ring cross-entropy + 0.1 * mean BCE chemical groups",
+  "checkpoint_selection": "lowest structure-averaged Morgan-bit MSE on the 200 Class 2 tune identities",
+  "training_rows_each_epoch": 2337266,
+  "batch_size": 192,
+  "epochs": 3,
+  "optimizer": "fused AdamW",
+  "learning_rate": 0.0001,
+  "minimum_learning_rate": 1e-05,
+  "weight_decay": 0.01,
+  "precision": "bf16 autocast; fp32 parameters",
+  "seed": 20261103,
+  "fixed_v1_used_for_selection": false,
+  "final_holdout_used": false,
+  "data_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "split_sha256": "a61153d18e46b97819c2f12920f55663d4821e17c8492fb27867d93182c516ea",
+  "label_manifest_sha256": "88a83011ecb6f9ee5569c3445c00f0f8886803f8bb41c1c1aea8cc4262df627b"
+}

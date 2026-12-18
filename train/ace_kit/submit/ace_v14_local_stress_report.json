@@ -1,0 +1,126 @@
+{
+  "test_d": {
+    "nb_bytes": 989768,
+    "n_cells": 55,
+    "stage_indices": {
+      "boot": 7,
+      "sync": 42,
+      "fp3": 43,
+      "s12_ma": 44,
+      "gpx": 45,
+      "gl3": 46,
+      "cosmo": 49,
+      "fc": 50,
+      "c2": 51,
+      "c1": 52,
+      "d3": 53
+    }
+  },
+  "test_bc": {
+    "timings": {
+      "fp3_10226_s": 71.99,
+      "stage12_pool_s": 29.61,
+      "msalign_super_s": 112.36,
+      "fiora_physcross_s": 61.58,
+      "glacier_v3_s": 122.88,
+      "cosmorin_8arch_s": 27.11,
+      "fragcross_5f_s": 27.56
+    },
+    "c2_fires": [
+      [
+        "m_01e922",
+        "keyhole_base_tail_v14",
+        0.315506,
+        1.98642,
+        6,
+        6,
+        "base_tail"
+      ],
+      [
+        "m_068354",
+        "keyhole_base_tail_v14",
+        0.732055,
+        1.827746,
+        5,
+        6,
+        "base_tail"
+      ]
+    ],
+    "c1_changes": [
+      [
+        "m_005e53",
+        "dual_mode",
+        false,
+        5
+      ],
+      [
+        "m_006153",
+        "dual_mode",
+        false,
+        4
+      ],
+      [
+        "m_00b5aa",
+        "pos_only",
+        false,
+        7
+      ],
+      [
+        "m_01e922",
+        "pos_only",
+        true,
+        11
+      ],
+      [
+        "m_0259d4",
+        "dual_mode",
+        false,
+        9
+      ],
+      [
+        "m_02d188",
+        "pos_only",
+        false,
+        7
+      ],
+      [
+        "m_0318b5",
+        "pos_only",
+        false,
+        7
+      ],
+      [
+        "m_043e86",
+        "pos_only",
+        false,
+        3
+      ],
+      [
+        "m_050bf1",
+        "pos_only",
+        false,
+        9
+      ],
+      [
+        "m_05b52e",
+        "dual_mode",
+        false,
+        3
+      ],
+      [
+        "m_068354",
+        "dual_mode",
+        true,
+        3
+      ],
+      [
+        "m_06e13d",
+        "neg_only",
+        false,
+        6
+      ]
+    ],
+    "peak_vram_gb": 1.69,
+    "peak_ram_gb": 4.46
+  }
+}

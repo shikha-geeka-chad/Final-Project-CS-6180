@@ -1,0 +1,66 @@
+{
+  "split_freeze_sha256": "a61153d18e46b97819c2f12920f55663d4821e17c8492fb27867d93182c516ea",
+  "row_assignments_sha256": "98df3125d32bd87afca3ecb99f5681217caf6b10c24ad86df077d0d86d03e020",
+  "train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "all_input_spectra": 2539608,
+  "partition_spectra": {
+    "train": 2337266,
+    "excluded_prior_reserved": 198536,
+    "final_holdout": 1869,
+    "development": 1937
+  },
+  "partition_unique_structure_keys": {
+    "train": 266155,
+    "excluded_prior_reserved": 7440,
+    "final_holdout": 300,
+    "development": 300
+  },
+  "excluded_prior_source_spectrum_rows_overlapping": {
+    "class1_pairwise_tune": 85859,
+    "class1_pairwise_confirmation": 89042,
+    "fixed_v1_class1_and_no_reference": 11926,
+    "peak_shortlist_holdout": 1902,
+    "transformer_fusion_fresh_confirmation": 1200,
+    "shortlist_development_and_confirmation": 2589,
+    "candidate_ranker_development_all_partitions": 3010,
+    "fingerprint_tune_and_confirm": 2358,
+    "transformer_v1_development": 650
+  },
+  "invalid_rows": {},
+  "longest_smiles_characters": 442,
+  "libraries_by_partition": {
+    "train": {
+      "drug_plus": 2057,
+      "enveda-180": 1135214,
+      "gnps": 188397,
+      "masaryk": 526,
+      "massbank": 83257,
+      "mona": 72900,
+      "msdial": 32365,
+      "pluskal_ms2": 483414,
+      "riken": 289589,
+      "spectraverse": 48823,
+      "enveda-np-examples": 724
+    },
+    "excluded_prior_reserved": {
+      "drug_plus": 488,
+      "enveda-180": 14765,
+      "gnps": 32452,
+      "masaryk": 126,
+      "massbank": 18470,
+      "mona": 19516,
+      "msdial": 8400,
+      "pluskal_ms2": 44167,
+      "riken": 57582,
+      "spectraverse": 2110,
+      "enveda-np-examples": 460
+    },
+    "final_holdout": {
+      "enveda-180": 1869
+    },
+    "development": {
+      "enveda-180": 1937
+    }
+  },
+  "all_eligible_training_rows_retained": true
+}

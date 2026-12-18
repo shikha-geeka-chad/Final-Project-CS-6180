@@ -1,0 +1,10 @@
+W1211 02:04:21.146000 1355665 site-packages/torch/distributed/run.py:851] 
+W1211 02:04:21.146000 1355665 site-packages/torch/distributed/run.py:851] *****************************************
+W1211 02:04:21.146000 1355665 site-packages/torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1211 02:04:21.146000 1355665 site-packages/torch/distributed/run.py:851] *****************************************
+[rank0]:[W1211 02:04:23.495182535 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+[init] Ace-GLACIER-v3-HardContr | fold=0 | ws=2 | GPU=NVIDIA GeForce RTX 5090 | warm_start=glacier_posneg_fold0.pt | n_decoys=5H+5R | tau=0.065 cw=0.85
+[data] fold=0 ready in 43.6s | total_specs=989,693 (extlib_known_ce=82,338) | hard={'formulas_mined': 26622, 'mols_mined': 549549, 'mean_top1_tanimoto': 0.5305, 'mine_s': 3.12} | val_jobs_sel=16,731 all=26,327 | LEAKS=0
+  [eval ep 00 (v1 base)] sel=0.81284 | comp=0.74209 (neg=0.75725 na=0.69691 pos=0.75688) | tt=0.94424 (69.5s)
+[gl3 f0 ep 01/01] spec=0.5462 rk=1.0255 mg=0.0599 hard_r1=0.6139 | lr_i=7.50e-05 | 2.5s
+[smoke] PASS! sel=0.80901 comp=0.73538 tt=0.94574

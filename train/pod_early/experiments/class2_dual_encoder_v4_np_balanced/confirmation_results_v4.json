@@ -1,0 +1,46 @@
+{
+  "experiment": "class2_dual_encoder_v4_np_balanced",
+  "cohort": "previously inspected synthetic Confirmation 200; comparative development only",
+  "candidate_list": "exact same full neutral-mass-window candidate rows for V3 and V4; fixed from V1 confirmation_candidate_windows.parquet",
+  "query_spectra": 258,
+  "structures": 200,
+  "mass_window_truth_coverage": 197,
+  "metrics": {
+    "v3": {
+      "structures": 200,
+      "rank1": 85,
+      "top5": 151,
+      "top25": 174,
+      "mrr25": 0.5605110791985792
+    },
+    "v4": {
+      "structures": 200,
+      "rank1": 87,
+      "top5": 146,
+      "top25": 174,
+      "mrr25": 0.5568850316350317
+    }
+  },
+  "paired_v4_vs_v3": {
+    "1": {
+      "gains": 12,
+      "losses": 10,
+      "both": 75
+    },
+    "5": {
+      "gains": 5,
+      "losses": 10,
+      "both": 141
+    },
+    "25": {
+      "gains": 3,
+      "losses": 3,
+      "both": 171
+    }
+  },
+  "runtime_seconds": 73.09893084099167,
+  "peak_gpu_memory_bytes": 189761536,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "visible_test_used": false,
+  "final_holdout_used": false
+}

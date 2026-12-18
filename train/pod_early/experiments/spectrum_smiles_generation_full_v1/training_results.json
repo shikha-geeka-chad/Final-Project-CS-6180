@@ -1,0 +1,9 @@
+{
+  "epochs_completed": 3,
+  "best_development_token_nll": 0.4792788359181631,
+  "selected_epoch": 3,
+  "training_rows_each_epoch": 2337266,
+  "development_rows_each_epoch": 1937,
+  "total_training_updates": 41706,
+  "elapsed_minutes": 36.68829166614839
+}

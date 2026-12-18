@@ -1,0 +1,129 @@
+{
+  "version_tag": "ace_v2_5fold_gl_ice_s2fp",
+  "model_dir": "/kaggle/input/casmi26-ace-models/pytorch/v1/2",
+  "model_dataset_slug": "",
+  "model_source_slug": "nischaydnk/casmi26-ace-models/pyTorch/v1/2",
+  "glacier_posneg": {
+    "enabled": true,
+    "budget_s_rerun": 1200.0,
+    "budget_s_commit": 180.0,
+    "bs_max": 32,
+    "apply_timstof_pos_efix": true,
+    "use_multi_gpu": true,
+    "session_min_left_s": 360.0
+  },
+  "iceberg_posneg": {
+    "enabled": true,
+    "budget_s_rerun": 1200.0,
+    "budget_s_commit": 180.0,
+    "bs_max": 48,
+    "max_nodes": 100,
+    "w_ent": 0.7,
+    "w_cos": 0.3,
+    "apply_timstof_pos_efix": true,
+    "use_multi_gpu": true,
+    "session_min_left_s": 360.0
+  },
+  "spec2fp_pro": {
+    "enabled": true,
+    "w_ll": 0.6,
+    "w_cos": 0.4,
+    "channel": "fused",
+    "apply_timstof_pos_efix": true,
+    "canonicalize_tautomer": true
+  },
+  "fusion": {
+    "enabled": true,
+    "keep1": true,
+    "min_covered": 2,
+    "pos_ice_gl": {
+      "ice": 0.14,
+      "gl_orig": 0.10,
+      "gl_posneg": 0.20,
+      "ice_posneg": 0.16,
+      "s2fp": 0.10,
+      "v10": 0.13,
+      "v9": 0.06,
+      "cp": 0.06,
+      "v11": 0.05
+    },
+    "pos_one_sim": {
+      "ice_or_gl": 0.16,
+      "gl_posneg": 0.24,
+      "ice_posneg": 0.18,
+      "s2fp": 0.10,
+      "v10": 0.14,
+      "v9": 0.06,
+      "cp": 0.06,
+      "v11": 0.06
+    },
+    "blind_with_both": {
+      "gl_posneg": 0.30,
+      "ice_posneg": 0.22,
+      "s2fp": 0.12,
+      "v10": 0.16,
+      "v9": 0.07,
+      "cp": 0.07,
+      "v11": 0.06
+    },
+    "blind_with_glpn": {
+      "gl_posneg": 0.36,
+      "s2fp": 0.14,
+      "v10": 0.22,
+      "v9": 0.10,
+      "cp": 0.09,
+      "v11": 0.09
+    },
+    "blind_with_icepn": {
+      "ice_posneg": 0.34,
+      "s2fp": 0.14,
+      "v10": 0.24,
+      "v9": 0.10,
+      "cp": 0.09,
+      "v11": 0.09
+    },
+    "blind_no_glpn": {
+      "s2fp": 0.14,
+      "v10": 0.38,
+      "v9": 0.17,
+      "cp": 0.16,
+      "v11": 0.15
+    }
+  },
+  "swap": {
+    "enabled": true,
+    "lib_guard": 0.825,
+    "start_max_h": 8.8,
+    "abort_h": 8.9,
+    "enable_blind_swap": true,
+    "cap_blind": 22,
+    "blind_use_gl_posneg": true,
+    "blind_use_ice_posneg": true,
+    "blind_use_s2fp": true,
+    "blind_consensus_mode": "dual_fwd_or_base4_veto",
+    "blind_glpn_min_margin": 0.10,
+    "blind_icepn_min_margin": 0.05,
+    "blind_other_min_agree": 4,
+    "blind_veto_min_z": 0.0,
+    "blind_icepn_veto_min_z": -0.10,
+    "blind_min_margin": 0.0,
+    "blind_rank_by": "fused_margin",
+    "blind_weights": {
+      "gl_posneg": 0.30,
+      "ice_posneg": 0.22,
+      "s2fp": 0.12,
+      "v10": 0.16,
+      "v9": 0.07,
+      "cp": 0.07,
+      "v11": 0.06
+    },
+    "enable_covered_swap": true,
+    "cap_covered": 10,
+    "covered_lib_guard": 0.78,
+    "covered_max_rank": 5,
+    "covered_consensus_mode": "tri_fwd_all_paradigm",
+    "covered_min_phys_margin": 0.35,
+    "covered_min_base4_agree": 3,
+    "covered_min_margin": 0.35
+  }
+}

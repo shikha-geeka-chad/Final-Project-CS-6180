@@ -1,0 +1,29 @@
+{
+  "experiment": "class2_dual_encoder_pubchem_v1",
+  "source_checkpoint": "/workspace/SMILES/experiments/class2_spectrum_structure_hard_negative_pubchem_v1/selected.pt",
+  "source_checkpoint_sha256": "c9b0be75aaece5da08cc9933a64abd73b0e533338b0da891931e9d00f2c21e94",
+  "data_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "split_sha256": "a61153d18e46b97819c2f12920f55663d4821e17c8492fb27867d93182c516ea",
+  "negative_rows_sha256": "84e76596ec3ead610d9d0ed65c69d70b88d3604e3dae2af9af3572a13062475b",
+  "negative_keys_sha256": "7feaa896d43413c4deefa4771c1fe87cc8f5a413f8925b7a76885f0526221152",
+  "graph_cache_sha256": "fbd8716c99863231aa2e7367ae3906731c67e8ff24a5121c6302c7c994d8e537",
+  "fit_structures": 266155,
+  "fit_spectra_each_epoch": 2337266,
+  "batch_size": 192,
+  "epochs": 3,
+  "seed": 20261104,
+  "fp": "Morgan radius 2, 512 bits, no chirality",
+  "loss": "local InfoNCE + 0.2 in-batch InfoNCE + 0.5 fingerprint BCE",
+  "temperature_init": 0.07,
+  "temperature_bounds": [
+    0.02,
+    0.2
+  ],
+  "graph": "4 residual GINE-style layers, width 256; mean/max pooling; fp branch gated residual alpha=0.1",
+  "epoch1": "freeze spectrum backbone; head LR 1e-3",
+  "epochs2_3": "backbone LR 1e-4; head/structure LR 5e-4",
+  "reserved_keys": 8040,
+  "visible_test_used": false,
+  "final_holdout_used": false,
+  "confirmation_used_for_training": false
+}

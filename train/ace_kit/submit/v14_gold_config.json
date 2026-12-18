@@ -1,0 +1,247 @@
+{
+  "version_tag": "ace_v14_gold_27m_gl3_physcross_unified50_c2_then_cf_c1",
+  "model_dir": "/kaggle/input/models/nischaydnk/casmi26-ace-models/pytorch/v1/12",
+  "model_dataset_slug": "",
+  "model_source_slug": "nischaydnk/casmi26-ace-models/pyTorch/v1/12",
+  "extra_dataset_sources": [
+    "cosmorin/casmi26-neon-3neural-scorers"
+  ],
+  "runtime_surgery": {
+    "skip_e160_redundant_ice_gl": false,
+    "patch_v4g_pubchem_fpi": false,
+    "patch_vt0_10226_logits": false,
+    "patch_vt0_skip_restpos": true
+  },
+  "extlib_mega": {
+    "enabled": false
+  },
+  "stage1_2_expansion": {
+    "enabled": true,
+    "lib_skip_tau": 0.80,
+    "fpi_enabled": true,
+    "fpi_top_k": 40,
+    "fpi_ppm": 10.0,
+    "fpi_pop_lam": 0.15,
+    "fpi_max_seconds_rerun": 210.0,
+    "fpi_max_seconds_commit": 35.0,
+    "max_s2_cands": 70,
+    "max_s3_cands": 50,
+    "min_pc_slots": 8,
+    "min_vt_slots": 4
+  },
+  "fiora_posneg": {
+    "enabled": true,
+    "budget_s_rerun": 720.0,
+    "budget_s_commit": 180.0,
+    "bs_max": 48,
+    "chunk_mols": 32,
+    "sim_mode": "hybrid",
+    "avg_mode": "score",
+    "apply_timstof_pos_efix": true,
+    "use_multi_gpu": true,
+    "session_min_left_s": 300.0
+  },
+  "ace_physcross_setx": {
+    "enabled": true,
+    "start_max_h": 8.45,
+    "abort_h": 8.70,
+    "budget_s_rerun": 900.0,
+    "budget_s_commit": 240.0,
+    "bs_max": 56,
+    "max_cands_per_mol": 50,
+    "max_specs_per_mol": 10,
+    "use_multi_gpu": true,
+    "apply_timstof_pos_efix": true
+  },
+  "isomercross_pro": {
+    "enabled": true,
+    "top_k_cands": 25,
+    "apply_timstof_pos_efix": true,
+    "score_mode": "zscore",
+    "mol_batch_size": 8
+  },
+  "glacier_posneg": {
+    "enabled": true,
+    "budget_s_rerun": 2100.0,
+    "budget_s_commit": 240.0,
+    "bs_max": 32,
+    "apply_timstof_pos_efix": true,
+    "use_multi_gpu": true,
+    "session_min_left_s": 300.0
+  },
+  "iceberg_posneg": {
+    "enabled": true,
+    "top_k_cands": 25,
+    "budget_s_rerun": 1200.0,
+    "budget_s_commit": 180.0,
+    "bs_max": 48,
+    "max_nodes": 100,
+    "w_ent": 0.7,
+    "w_cos": 0.3,
+    "apply_timstof_pos_efix": true,
+    "use_multi_gpu": true,
+    "session_min_left_s": 300.0
+  },
+  "spec2fp_10226": {
+    "enabled": true,
+    "logit_offset": 1.00,
+    "w_bz": 0.65,
+    "w_cos": 0.35,
+    "high_mass_da": 550.0,
+    "channel": "fused",
+    "apply_timstof_pos_efix": true,
+    "mask_domain_shortcuts": true
+  },
+  "ultrams_10226": {
+    "enabled": true,
+    "logit_offset": 1.00,
+    "w_bz": 0.50,
+    "w_cos": 0.50,
+    "high_mass_da": 550.0,
+    "channel": "fused",
+    "apply_timstof_pos_efix": true,
+    "mask_domain_shortcuts": true
+  },
+  "dreams_10226": {
+    "enabled": true,
+    "logit_offset": 1.00,
+    "w_bz": 0.65,
+    "w_cos": 0.35,
+    "high_mass_da": 550.0,
+    "channel": "fused",
+    "apply_timstof_pos_efix": true,
+    "mask_domain_shortcuts": true
+  },
+  "cosmorin_neon": {
+    "enabled": true,
+    "dataset_slug": "cosmorin/casmi26-neon-3neural-scorers",
+    "start_max_h": 8.40,
+    "abort_h": 8.65,
+    "max_cands_per_mol": 50,
+    "budget_s_rerun": 1200.0,
+    "budget_s_commit": 300.0,
+    "model_weights": {
+      "cosmo_em": 0.19,
+      "cosmo_cv": 0.15,
+      "cosmo_xa3": 0.10,
+      "cosmo_iso2": 0.07,
+      "cosmo_mg2": 0.07,
+      "cosmo_apb": 0.11,
+      "cosmo_fd2": 0.21,
+      "cosmo_fdb": 0.10
+    }
+  },
+  "ace_msalign_super": {
+    "enabled": true,
+    "start_max_h": 8.40,
+    "abort_h": 8.65,
+    "max_cands_per_mol": 70,
+    "budget_s_rerun": 900.0,
+    "budget_s_commit": 240.0,
+    "apply_timstof_pos_efix": true
+  },
+  "ace_fragcross_gnn": {
+    "enabled": true,
+    "start_max_h": 8.55,
+    "abort_h": 8.75,
+    "max_cands_per_mol": 50,
+    "budget_s_rerun": 420.0,
+    "budget_s_commit": 180.0,
+    "n_rdkit_workers": 2,
+    "s2_weight": 0.75,
+    "use_fp16_amp": true
+  },
+  "swap": {
+    "enabled": true,
+    "order": "c2_before_c1",
+    "lib_guard": 0.80,
+    "start_max_h": 8.75,
+    "abort_h": 8.88,
+    "high_mass_da": 550.0,
+    "temp": 0.50,
+    "s1_reg_w": 0.12,
+    "enable_blind_swap": true,
+    "cap_sanpier_blind": 15,
+    "cap_blind": 25,
+    "blind_pg_min": 0.30,
+    "blind_fwd_min": 0.50,
+    "enable_weak_swap": true,
+    "cap_weak": 30,
+    "weak_pg_min": 0.25,
+    "weak_fwd_min": 0.50,
+    "weak_gl_min": 0.20,
+    "weak_fi_min": 0.20,
+    "enable_covered_swap": true,
+    "cap_covered": 15,
+    "cov_pg_min": 0.30,
+    "cov_fwd_min": 0.55,
+    "cov_gl_min": 0.20,
+    "cov_fi_min": 0.25,
+    "enable_keyhole_swap": true,
+    "cap_keyhole": 20,
+    "keyhole_pg_min": 0.25,
+    "keyhole_fwd_min": 0.50,
+    "keyhole_abs_fwd_min": 0.42
+  },
+  "fusion": {
+    "enabled": true,
+    "order": "c1_after_c2",
+    "cross_formula": true,
+    "keep1": true,
+    "hybrid_zrrf": true,
+    "rrf_alpha": 0.25,
+    "k_rrf": 4.0,
+    "w_log": 0.45,
+    "novel_ix_cap": 28.0,
+    "allow_novel_into_r2_25": true,
+    "lib_shield_tau": 0.80,
+    "high_mass_da": 550.0,
+    "family_weights_by_mode": {
+      "pos_only": {
+        "gl3": 0.17, "fi2": 0.13, "px": 0.10, "ice": 0.05, "icx": 0.01,
+        "cos8": 0.20, "ma": 0.10, "fc": 0.06, "fp3": 0.08, "e160_4p": 0.10
+      },
+      "dual_mode": {
+        "gl3": 0.19, "fi2": 0.15, "px": 0.12, "ice": 0.06, "icx": 0.02,
+        "cos8": 0.14, "ma": 0.09, "fc": 0.07, "fp3": 0.08, "e160_4p": 0.08
+      },
+      "neg_only": {
+        "gl3": 0.27, "fi2": 0.15, "px": 0.10, "ice": 0.00, "icx": 0.00,
+        "cos8": 0.22, "ma": 0.00, "fc": 0.00, "fp3": 0.06, "e160_4p": 0.20
+      },
+      "na_k": {
+        "gl3": 0.06, "fi2": 0.18, "px": 0.04, "ice": 0.00, "icx": 0.00,
+        "cos8": 0.23, "ma": 0.00, "fc": 0.00, "fp3": 0.04, "e160_4p": 0.45
+      }
+    }
+  },
+  "class3_msnovelist": {
+    "enabled": true,
+    "beam_size_each": 32,
+    "top_n_formulas": 2,
+    "max_novel_per_mol": 12,
+    "top_k_inject": 6,
+    "lib_skip_thr": 0.80,
+    "trigger_max_db_gl": 0.40,
+    "trigger_max_db_fi": 0.40,
+    "tier_a_enabled": true,
+    "tier_a_lock_k": 15,
+    "tier_a_lock_k_deep_miss": 5,
+    "deep_miss_max_db_fwd": 0.30,
+    "tier_b_enabled": true,
+    "tier_b_target_rank": 2,
+    "tier_b_lib_guard": 0.75,
+    "max_db_gl_max": 0.35,
+    "max_db_fi_max": 0.35,
+    "dn_glacier_min": 0.40,
+    "dn_fiora_min": 0.40,
+    "delta_fwd_min": 0.20,
+    "delta_msalign_min": 0.20,
+    "delta_fragcross_min": 0.20,
+    "require_exact_formula": true,
+    "budget_s_rerun": 360.0,
+    "budget_s_commit": 90.0,
+    "start_max_h": 8.70,
+    "abort_h": 8.92
+  }
+}

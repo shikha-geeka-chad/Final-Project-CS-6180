@@ -1,0 +1,76 @@
+{
+  "protocol": "same frozen cosine top-50 candidate/reference pairs; mass/polarity filter and query aggregation unchanged; cosine sqrt baseline reproduction check; rank by candidate mean score; score once per identity",
+  "selection": "choose scorer by tune MRR@25 only; confirmation set is comparative because prior matcher study already evaluated it",
+  "summary": {
+    "tune": {
+      "cosine_sqrt": {
+        "structures": 2581,
+        "candidate_recall": 2508,
+        "top1": 2301,
+        "top5": 2477,
+        "top25": 2508,
+        "mrr_at_25": 0.9218390879459861
+      },
+      "cosine_linear": {
+        "structures": 2581,
+        "candidate_recall": 2508,
+        "top1": 2263,
+        "top5": 2477,
+        "top25": 2508,
+        "mrr_at_25": 0.9134547679215157
+      },
+      "entropy_weighted": {
+        "structures": 2581,
+        "candidate_recall": 2508,
+        "top1": 2309,
+        "top5": 2482,
+        "top25": 2508,
+        "mrr_at_25": 0.9237588644897115
+      }
+    },
+    "confirm": {
+      "cosine_sqrt": {
+        "structures": 2567,
+        "candidate_recall": 2496,
+        "top1": 2323,
+        "top5": 2479,
+        "top25": 2495,
+        "mrr_at_25": 0.931272497575575
+      },
+      "cosine_linear": {
+        "structures": 2567,
+        "candidate_recall": 2496,
+        "top1": 2283,
+        "top5": 2475,
+        "top25": 2495,
+        "mrr_at_25": 0.9216973245266893
+      },
+      "entropy_weighted": {
+        "structures": 2567,
+        "candidate_recall": 2496,
+        "top1": 2340,
+        "top5": 2479,
+        "top25": 2495,
+        "mrr_at_25": 0.9357985443980769
+      }
+    }
+  },
+  "checks": {
+    "tune": {
+      "saved_rank_match_count": 2581,
+      "structures": 2581,
+      "same_cosine_candidate_pairs": 9679,
+      "pair_rows_with_truth": 2508,
+      "all_three_scorers_pair_scoring_seconds": 1.5037423290777951,
+      "total_seconds_including_ranking_and_io": 12.098021493060514
+    },
+    "confirm": {
+      "saved_rank_match_count": 2567,
+      "structures": 2567,
+      "same_cosine_candidate_pairs": 9490,
+      "pair_rows_with_truth": 2496,
+      "all_three_scorers_pair_scoring_seconds": 1.475741890957579,
+      "total_seconds_including_ranking_and_io": 12.004235280910507
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "experiment": "class2_dual_encoder_pubchem_v3",
+  "mining": "Same-formula top negatives ranked using frozen V2 embeddings; all 266,155 fitting identities considered.",
+  "candidate_pool_limit": "Not exhaustive over full PubChem \u00b110 ppm. Formula filtering/scoring was limited to the 1,761,522 official-key candidates that are both in the existing 128-row V2 sampled PubChem universe and have a cached V2 graph. Exact formulas/masses were calculated from neutralized RDKit structures. Bucket B mass windows use the same cache-supported pool.",
+  "fit_identities": 266155,
+  "fit_spectrum_rows": 2337266,
+  "reserved_keys": 8040,
+  "fit_identities_with_truth_mass_within_10ppm": 262194,
+  "same_formula_negative_counts": {
+    "at_least_1": 254995,
+    "at_least_6": 237645,
+    "median": 6.0,
+    "mean": 5.538892750464955
+  },
+  "selected_negative_slots": 2071572,
+  "identities_with_8_slots": 239961,
+  "identities_with_under_8_slots": 26594,
+  "slot_source_counts": {
+    "same_formula_top6": 1474204,
+    "bucketB_backfill": 110705,
+    "bucketB_anchor": 245016,
+    "v2_replay_or_bucketB_fallback": 241647
+  },
+  "reserved_negative_collision_count": 0,
+  "positive_collision_count": 0,
+  "same_formula_count_per_identity_quantiles": {
+    "p50": 6.0,
+    "p90": 6,
+    "p99": 6
+  },
+  "elapsed_seconds": 204.42329622499892,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "peak_gpu_memory_bytes": 21677056,
+  "inputs": {
+    "v2_checkpoint_sha256": "77403b07f7b8d76a67b262ad768b028d61374bf5c001a1e137429cd085d7c1cd",
+    "train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+    "reserved_sha256": "4dbcd2e14e1cef9cc027f3642e6a5bd66e39962d4f3852c56b7be9db14822087",
+    "graph_cache_sha256": "363db6b56c1610a5ff720d3a8b2d6d696b114cdc1bfcbda0167bc268fa1ea494",
+    "exact_formula_cache_sha256": "99adfb743ff7d67631e92b6694b7e30e11f4bbfb3989f42f071719bc6de34a56"
+  },
+  "outputs": {
+    "v3_hard_negative_metric_keys.npy": "c60c8f5bdcb91f23efc70c1615a878c50d2fbe426eb0211da7eea916c0f22589",
+    "v3_hard_negative_source.npy": "4164994620244c85d6fd60c423b83e33811b1b15a8775280abfb34d4e25eee16",
+    "v3_hard_negative_v2_scores.npy": "01c70cc665e22655d2b3c5c8521b766272c6a464e1a70442f45e10238d102919",
+    "v3_same_formula_negative_counts.npy": "8577e899fb6e14ad093a2c725d168dbc865818353f1b76f4e1c393c6f07de093",
+    "v3_mass_window_cache_counts.npy": "85734c93d28d940b97cd90f32b33697bfdda1bdf42f437cd578e33e1473b3f6a",
+    "v2_cached_candidate_embeddings.fp16.npy": "d311687ef0fb2648d36b4a90f628c73e2cec2b949ca2be9eb12202e06e34dac5",
+    "v2_fit_query_mean_embeddings.fp32.npy": "a328863b8c7a1ee3e8bb59a9302ead81209d41c23c1bf40f9b7553d8de3e03b1",
+    "out_of_window_anchor_repair.json": "594df88d8bf900c541b903b739ff1f50f148471c43af0d7f5065b06be91b79f1",
+    "duplicate_anchor_repair.json": "8280ee6e312e86dec1856e58f9d2bedbe1b8038cdf08846e8e16774bcf707a18",
+    "negative_table_verification.json": "a506e7f9b3d08a8eb2a44aa5cc3e865fa86143bdf59e190de6b283cd82c390db"
+  },
+  "post_mining_repairs": {
+    "out_of_window_replay_anchors_replaced": 21,
+    "duplicate_negative_keys_replaced": 16,
+    "unfillable_replay_slots": 8,
+    "verification": "negative_table_verification.json; all remaining selected negatives are distinct, source-1 formula matches and source-2/3/4 formula mismatches, none reserved or truth, and all within neutral \u00b110 ppm."
+  }
+}

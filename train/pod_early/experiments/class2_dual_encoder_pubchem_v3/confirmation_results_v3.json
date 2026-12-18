@@ -1,0 +1,95 @@
+{
+  "experiment": "class2_dual_encoder_pubchem_v3",
+  "evaluation": "previously inspected 200-molecule confirmation cohort; comparative development only",
+  "query_spectra": 258,
+  "structures": 200,
+  "mass_window_truth_coverage": 197,
+  "candidate_entries": 2329539,
+  "candidate_unique_structures": 2262618,
+  "metrics": {
+    "dual_v2_score": {
+      "structures": 200,
+      "rank1": 65,
+      "top5": 131,
+      "top25": 164,
+      "top100": 184,
+      "top1000": 194,
+      "mrr25": 0.4647877110989323
+    },
+    "dual_v3_raw": {
+      "structures": 200,
+      "rank1": 85,
+      "top5": 151,
+      "top25": 174,
+      "top100": 184,
+      "top1000": 192,
+      "mrr25": 0.5605110791985792
+    },
+    "dual_v3_centered": {
+      "structures": 200,
+      "rank1": 82,
+      "top5": 150,
+      "top25": 174,
+      "top100": 184,
+      "top1000": 192,
+      "mrr25": 0.5527797272172272
+    }
+  },
+  "paired_vs_v2": {
+    "v3_raw": {
+      "1": {
+        "gains": 25,
+        "losses": 5,
+        "both": 60
+      },
+      "5": {
+        "gains": 22,
+        "losses": 2,
+        "both": 129
+      },
+      "25": {
+        "gains": 13,
+        "losses": 3,
+        "both": 161
+      },
+      "100": {
+        "gains": 4,
+        "losses": 4,
+        "both": 180
+      }
+    },
+    "v3_centered": {
+      "1": {
+        "gains": 24,
+        "losses": 7,
+        "both": 58
+      },
+      "5": {
+        "gains": 22,
+        "losses": 3,
+        "both": 128
+      },
+      "25": {
+        "gains": 13,
+        "losses": 3,
+        "both": 161
+      },
+      "100": {
+        "gains": 4,
+        "losses": 4,
+        "both": 180
+      }
+    }
+  },
+  "top10_centering": {
+    "gamma": 0.1,
+    "method": "for each query spectrum, rank candidate embeddings by raw V3 cosine; center that spectrum\u2019s top 10 embeddings; add gamma times cosine to normalized centered embeddings to those top 10 only; average candidate scores over query spectra for the molecule",
+    "gamma_not_tuned_on_confirmation": true
+  },
+  "same_formula_rank2_5_subset": "See same_formula_v3_error_analysis.json; cohort labels inherited from V2 ranks, descriptive comparative analysis only.",
+  "runtime_seconds": 70.78228889800084,
+  "peak_gpu_memory_bytes": 130122240,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "visible_test_used": false,
+  "final_holdout_used": false
+}

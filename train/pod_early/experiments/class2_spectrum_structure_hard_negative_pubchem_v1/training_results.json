@@ -1,0 +1,80 @@
+{
+  "epochs_completed": 3,
+  "training_structures": 266155,
+  "training_spectra_each_epoch": 2337266,
+  "updates": 36522,
+  "elapsed_minutes": 24.60509482798322,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "peak_allocated_gib": 1.284536361694336,
+  "selected_epoch": 2,
+  "tune_baseline_fingerprint_only": {
+    "rank1": 0,
+    "top5": 0,
+    "top25": 2,
+    "top1000": 39,
+    "mrr25": 0.0011666666666666668
+  },
+  "tune_selected_fingerprint_only": {
+    "rank1": 0,
+    "top5": 1,
+    "top25": 2,
+    "top1000": 40,
+    "mrr25": 0.001607142857142857
+  },
+  "confirmation_comparison": {
+    "evaluation": "same existing 200 identity-disjoint confirmation molecules; comparative development because this set was previously inspected",
+    "candidate_lists_identical": true,
+    "candidate_list_check": "same mass-window PubChem rows, deduplicated official keys, per molecule; asserted window rows, pool keys, and truth coverage are identical",
+    "truth_mass_window_coverage": 197,
+    "baseline_v1_fingerprint_only": {
+      "rank1": 4,
+      "top5": 11,
+      "top25": 37,
+      "top1000": 129,
+      "mrr25": 0.04477643941997488
+    },
+    "baseline_v1_fingerprint_plus_groups_rings": {
+      "rank1": 5,
+      "top5": 11,
+      "top25": 38,
+      "top1000": 132,
+      "mrr25": 0.04714824137215441
+    },
+    "hard_negative_finetune_fingerprint_only": {
+      "rank1": 8,
+      "top5": 13,
+      "top25": 43,
+      "top1000": 138,
+      "mrr25": 0.058484428560700595
+    },
+    "hard_negative_finetune_fingerprint_plus_groups_rings": {
+      "rank1": 6,
+      "top5": 14,
+      "top25": 42,
+      "top1000": 140,
+      "mrr25": 0.053295023088366734
+    },
+    "paired_vs_baseline_fingerprint_only": {
+      "top25_gains": 6,
+      "top25_losses": 0,
+      "rank1_gains": 4,
+      "rank1_losses": 0
+    },
+    "paired_vs_baseline_groups_rings": {
+      "top25_gains": 4,
+      "top25_losses": 0,
+      "rank1_gains": 1,
+      "rank1_losses": 0
+    },
+    "per_molecule_csv": "confirmation_per_molecule.csv",
+    "ranked_candidates": "rankings/selected_confirm/candidate_ranked_top1000.parquet"
+  },
+  "negative_mining_runtime_minutes": 30.5,
+  "tune_full_window_ranking_runtime_seconds": 710.9,
+  "selected_confirmation_ranking_runtime_seconds": 769.7,
+  "baseline_confirmation_ranking_runtime_seconds": 773.4,
+  "status": "complete; epoch selected on tune; confirmation result is comparative development because identities were previously inspected",
+  "reserved_identity_keys": 8040,
+  "reserved_negative_overlap_keys": 0,
+  "superseded_attempt_reserved_negative_slots": 861
+}

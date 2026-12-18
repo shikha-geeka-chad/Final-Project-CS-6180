@@ -1,0 +1,30 @@
+{
+  "evaluation": "Class 2 identity-disjoint 200 confirmation structures; this cohort was used for earlier ridge diagnostics, so comparative development only",
+  "structures": 200,
+  "coverage": {
+    "truth_in_attached_pubchem_mass_window": 197,
+    "truth_in_fingerprint_top1000": 129,
+    "truth_in_multitask_top1000": 132,
+    "truth_in_fingerprint_top25": 37,
+    "truth_in_multitask_top25": 38
+  },
+  "fingerprint_only": {
+    "rank1": 4,
+    "top5": 11,
+    "top25": 37,
+    "mrr25": 0.04477643941997488
+  },
+  "fingerprint_plus_groups_and_rings": {
+    "rank1": 5,
+    "top5": 11,
+    "top25": 38,
+    "mrr25": 0.04714824137215441
+  },
+  "paired": {
+    "top25_gains": 1,
+    "top25_losses": 0,
+    "rank1_gains": 2,
+    "rank1_losses": 1
+  },
+  "candidate_scores": "Each query uses the same deduplicated PubChem \u00b110 ppm pool; soft Morgan Tanimoto is the primary score. The auxiliary score adds within-query z-scored mean group log-likelihood and mean ring-count log-likelihood, each with fixed weight 0.1. No candidates are filtered by descriptor predictions."
+}

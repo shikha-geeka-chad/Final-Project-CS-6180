@@ -319,7 +319,105 @@ def write_pdf(rows: dict[str, dict]) -> None:
         "are smaller than the noise of a 125-molecule public board.",
     )
 
-    # 5. Related work and limits
+    # 5. Models trained here, then ensembled
+    pdf.add_page()
+    heading(pdf, "Models trained here")
+    body(
+        pdf,
+        "The leaderboard numbers above mix two kinds of combination. A weight soup averages parameters. "
+        "A score ensemble leaves each model intact and mixes its scores. Both were trained or adapted on this machine "
+        "before the later Ace stack. The longer inventory is docs/trained_models.md.",
+    )
+    pdf.set_x(pdf.l_margin)
+    pdf.set_font("DejaVu", "B", 13)
+    pdf.set_text_color(20, 20, 20)
+    pdf.multi_cell(0, 7, "FRIGID, a Class 3 generator", new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(1)
+    body(
+        pdf,
+        "FRIGID writes a structure that is not in PubChem. It is conditioned on a fingerprint and a formula. "
+        "The decoder, DLM.ckpt, is the official release. It was not trained from scratch here. "
+        "What was trained here is the MIST fingerprint encoder FRIGID reads. "
+        "A weight soup of that encoder at step 6,000, mist_np_promoted.pt, is the checkpoint that was kept.",
+    )
+    body(
+        pdf,
+        "With the true formula given to the decoder, the official encoder averaged 7 exact matches out of 90 "
+        "on a COCONUT set at or below 500 Da. The soup averaged 10 out of 90. "
+        "That is an upper bound. On timsTOF spectra with an inferred formula, the same generator recovered "
+        "12 of 488 structures with the first formula and 16 of 488 across the top three formulas.",
+    )
+    body(
+        pdf,
+        "Those hits were then inserted as at most one extra candidate. "
+        "A light insert at rank 8, ranks 1–7 locked, scored public 0.521 and private 0.363 (submission 59329811). "
+        "A budgeted insert on the 0.511 stack, ranks 1–4 locked, scored public 0.511 and private 0.362 (submission 59077390). "
+        "FRIGID stayed a candidate source. It was not a member of the later score mix.",
+    )
+    pdf.set_x(pdf.l_margin)
+    pdf.set_font("DejaVu", "B", 13)
+    pdf.set_text_color(20, 20, 20)
+    pdf.multi_cell(0, 7, "Spectrum ranker and DreamsFP", new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(1)
+    body(
+        pdf,
+        "v80 is the early spectrum tower. R0 is a fold-clean copy with fold 0 held out. "
+        "On 50 fold-0 queries, R0 scored 0.674 against 0.595 for the public v1 channel. "
+        "On the leaderboard that channel scored public 0.504 and private 0.367 (submission 59282348).",
+    )
+    body(
+        pdf,
+        "Stage 4 froze v80’s molecule tower and trained the spectrum tower and fingerprint head. "
+        "Standalone MRR@25 went from 0.6405 to 0.6701. "
+        "Stage 5 then averaged the weights: (1 − α) · v80 + α · that fine-tune. "
+        "The local score rose with α, from 0.6028 at α = 0 to 0.6275 at α = 1, when each soup was ensembled with v1. "
+        "Dropped into the Kaggle stack, the fine-tune scored public 0.491 (submission 59144850) "
+        "and the α = 0.75 soup scored public 0.484 (submission 59168366).",
+    )
+    body(
+        pdf,
+        "DreamsFP is a fine-tune of the public DreaMS backbone: fingerprint loss, a contrastive term, and a small element term. "
+        "The submitted checkpoint is one run, dreamsfp_d2.pt, not an average of the later folds. "
+        "On a natural-product holdout, weight 0.25 on ranks 2–25 moved MRR from 0.7815 to 0.7915. "
+        f"On the leaderboard that blend scored public {f3(d25,'public_mrr')} (submission {d25['submission_ref']}). "
+        f"Weight 0.10 tied public {f3(d10,'public_mrr')}.",
+    )
+
+    pdf.add_page()
+    heading(pdf, "How those models were ensembled")
+    body(
+        pdf,
+        "The GLACIER timsTOF heads are another weight soup. Five folds were trained with the base trunk frozen. "
+        "Fold 0 cosine on timsTOF went from 0.547 to 0.606. "
+        f"Averaged and paired with a rank-1 gate, the soup scored public {f3(soup,'public_mrr')} "
+        f"(submission {soup['submission_ref']}). "
+        f"Used only on ranks 2–25, it scored public {f3(pat,'public_mrr')} (submission {pat['submission_ref']}).",
+    )
+    body(
+        pdf,
+        "The later Ace stack is a score ensemble, not another weight average. "
+        "Each family keeps its own weights. Scores are turned into z-scores and mixed with reciprocal-rank fusion: "
+        "0.75 · z + 0.25 · RRF. By the frozen shortlist that mix had about 25 scorers: "
+        "forward models, fingerprint models, and graph models. "
+        f"Public MRR was {f3(s,'public_mrr')}. Private MRR was {f3(s,'private_mrr')}.",
+    )
+    body(
+        pdf,
+        "Version 17 did not soup those weights. It searched 106 million PubChem entries for structures the frozen list had missed, "
+        "then scored the new hits with four families already in the ensemble. "
+        f"Private MRR went from {f3(b,'private_mrr')} to {f3(v,'private_mrr')}. "
+        f"Public MRR fell from {f3(s,'public_mrr')} to {f3(v,'public_mrr')}. "
+        "FRIGID, the v80 soup, and the GLACIER timsTOF soup were not inside that final mix. "
+        "They had already been measured on their own, and they had lost or tied.",
+    )
+    body(
+        pdf,
+        "Weight soups helped when the test looked like the training loss. "
+        "They did not help when they replaced a channel the rest of the pipeline already trusted. "
+        "The score ensemble helped when each model was left intact and the candidate list was the thing that changed.",
+    )
+
+    # 6. Related work and limits
     pdf.add_page()
     heading(pdf, "Related work")
     body(
@@ -373,7 +471,8 @@ def write_pdf(rows: dict[str, dict]) -> None:
     body(
         pdf,
         "The MRR definition: code/metric.py, compute_mrr_at_25. "
-        "Longer notes on the failed runs: docs/negative_results.md.",
+        "Longer notes on the failed runs: docs/negative_results.md. "
+        "The model inventory and both ensembles: docs/trained_models.md.",
         size=10,
     )
 

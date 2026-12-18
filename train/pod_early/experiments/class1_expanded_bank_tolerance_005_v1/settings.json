@@ -1,0 +1,13 @@
+{
+  "reference_bank": "same 709,208-row expanded source bank as class1_reference_expansion_entropy_v1",
+  "changed_parameter": {
+    "fragment_mz_tolerance_da": {
+      "baseline": 0.02,
+      "experiment": 0.05
+    }
+  },
+  "all_other_parameters": "unchanged from class1_reference_expansion_entropy_v1/settings.json",
+  "matching": "direct peak matches only; no precursor-shifted matching",
+  "preprocessing": "same 0.005 intensity floor, precursor+2 Da ceiling, top-256 cap, square-root transform and L2 normalization",
+  "identity_key": "official tautomer-normalized connectivity key"
+}

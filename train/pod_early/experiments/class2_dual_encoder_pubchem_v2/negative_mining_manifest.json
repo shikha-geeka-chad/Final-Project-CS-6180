@@ -1,0 +1,28 @@
+{
+  "fitting_structures": 266155,
+  "max_sampled_rows_per_identity": 128,
+  "mean_valid_distinct_wrong_keys_in_sample": 124.91640961094099,
+  "median_valid_distinct_wrong_keys_in_sample": 128.0,
+  "identities_with_six_or_more_valid_sampled_keys": 264121,
+  "hard_negative_slots": 2113119,
+  "dual_v1_mined_slots": 1585296,
+  "v1_replay_slots": 527823,
+  "identities_with_8_negatives": 264097,
+  "reserved_key_intersection": 0,
+  "positive_identity_collision_count": 0,
+  "source_policy": "up to six highest V1 dual cosine impostors, then two highest distinct clean V1 fingerprint hard negatives; fill shortfall from next V1 dual impostors",
+  "seconds": 141.87499353429303,
+  "inputs": {
+    "sampled_row_ids_sha256": "3b25d76329b1120950ec96948c4d83ae95447526ced534d6aac5d6735d7d31d8",
+    "sampled_row_keys_sha256": "c9c5ff503eb2836595c9d43e8e883e16565aaf938c6d5b1a8cdae358724f68b5",
+    "candidate_embeddings_sha256": "b05a49fd208811991b7dfca1478d32f5e75fa89464d43429b8593a39f3546b90",
+    "query_embeddings_sha256": "5d49f200bf7b8ecf45c15c2a090661f820269c24130c556ed035d1c533e621d5",
+    "reserved_keys_sha256": "4dbcd2e14e1cef9cc027f3642e6a5bd66e39962d4f3852c56b7be9db14822087"
+  },
+  "outputs": {
+    "dual_v2_hard_negative_metric_keys.npy": "7874333f2a72a5d406ece8033aa11a1239db288f172d1f64da7e16665721cda3",
+    "dual_v2_hard_negative_row_ids.npy": "f39f44284731c39a24430000a3514897b7b6f049061127f8ae6863e0308b0fcd",
+    "dual_v2_hard_negative_scores.npy": "e39e4142b83f1d32225645beb14dc7bf2ff65815d131fcda29bb30002c48d3c5",
+    "dual_v2_hard_negative_source.npy": "57f1a2600b5ee89ea8bdd053059cf4ef2e67e7a8e61491eb174d610cc040e227"
+  }
+}

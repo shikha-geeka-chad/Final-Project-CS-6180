@@ -1,0 +1,58 @@
+{
+  "experiment": "class2_dual_encoder_v4_np_balanced",
+  "cohort": "Slice A; prior inspected Class 2 development set",
+  "pool": "Full local PubChem tier plus COCONUT; neutral mass \u00b110 ppm; candidate keys canonicalized by same feature pipeline; V3/V4 evaluated on identical per-query candidate dictionaries",
+  "catalog_prior": "Previously assessed fixed +0.08 to raw cosine for COCONUT or PubChemLite membership; no V4-specific tuning. This is a comparative replay, not a fresh validation score.",
+  "summary": {
+    "v3_raw": {
+      "structures": 93,
+      "truth_mass_window": 91,
+      "rank1": 9,
+      "top5": 25,
+      "top25": 47,
+      "mrr25": 0.17985038413747392
+    },
+    "v3_prior08": {
+      "structures": 93,
+      "truth_mass_window": 91,
+      "rank1": 20,
+      "top5": 39,
+      "top25": 65,
+      "mrr25": 0.3137966535598744
+    },
+    "v4_raw": {
+      "structures": 93,
+      "truth_mass_window": 91,
+      "rank1": 10,
+      "top5": 26,
+      "top25": 47,
+      "mrr25": 0.19824718088300433
+    },
+    "v4_prior08": {
+      "structures": 93,
+      "truth_mass_window": 91,
+      "rank1": 20,
+      "top5": 41,
+      "top25": 65,
+      "mrr25": 0.325480587279325
+    }
+  },
+  "paired_top25": {
+    "raw": {
+      "gains": 3,
+      "losses": 3,
+      "both": 44
+    },
+    "prior08": {
+      "gains": 1,
+      "losses": 1,
+      "both": 64
+    }
+  },
+  "query_spectra": 417,
+  "runtime_seconds": 351.1155342949787,
+  "peak_gpu_memory_bytes": 802114560,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "visible_test_used": false,
+  "final_holdout_used": false
+}

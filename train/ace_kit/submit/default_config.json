@@ -1,0 +1,142 @@
+{
+  "version_tag": "ace_v1",
+  "model_dir": "/kaggle/input/casmi26-ace-models",
+  "model_dataset_slug": "nischaydnk/casmi26-ace-models",
+  "glacier_posneg": {
+    "enabled": true,
+    "budget_s_rerun": 1200.0,
+    "budget_s_commit": 180.0,
+    "bs_max": 32,
+    "apply_timstof_pos_efix": true,
+    "use_multi_gpu": true,
+    "session_min_left_s": 360.0
+  },
+  "spec2fp_pro": {
+    "enabled": true,
+    "w_ll": 0.65,
+    "w_cos": 0.35,
+    "channel": "fused",
+    "apply_timstof_pos_efix": true,
+    "canonicalize_tautomer": true
+  },
+  "dreams_fp_pro": {
+    "enabled": true,
+    "w_ll": 0.50,
+    "w_cos": 0.50,
+    "channel": "cos",
+    "apply_timstof_pos_efix": true,
+    "canonicalize_tautomer": true
+  },
+  "isomercross_pro": {
+    "enabled": false,
+    "apply_timstof_pos_efix": true
+  },
+  "fiora_posneg": {
+    "enabled": false,
+    "budget_s_rerun": 600.0,
+    "budget_s_commit": 180.0,
+    "bs_max": 64,
+    "chunk_mols": 40,
+    "sim_mode": "hybrid",
+    "avg_mode": "score",
+    "apply_timstof_pos_efix": true,
+    "use_multi_gpu": true,
+    "session_min_left_s": 360.0
+  },
+  "upstream_rescue": {
+    "enabled": false,
+    "lib_guard": 0.80,
+    "lock_top_k": 5,
+    "evict_start_rank": 16,
+    "max_pool_per_mol": 250,
+    "max_rescues": 4,
+    "ppm_offset": 1.5,
+    "max_ppm": 10.0,
+    "z_floor": 1.0,
+    "tail_gap": 0.50,
+    "allow_novel_formula": true,
+    "novel_formula_z_floor": 1.75,
+    "novel_formula_max_ppm": 5.0,
+    "w_s_ll": 0.40,
+    "w_s_cos": 0.40,
+    "w_d_cos": 0.20,
+    "w_fallback_s_ll": 0.60,
+    "w_fallback_s_cos": 0.40,
+    "apply_timstof_pos_efix": true,
+    "canonicalize_tautomer": true
+  },
+  "fusion": {
+    "enabled": true,
+    "keep1": true,
+    "min_covered": 2,
+    "pos_ice_gl": {
+      "ice": 0.20,
+      "gl_orig": 0.10,
+      "gl_posneg": 0.22,
+      "v10": 0.16,
+      "v9": 0.08,
+      "cp": 0.08,
+      "v11": 0.06,
+      "s2fp": 0.10,
+      "dreams": 0.0,
+      "isomercross": 0.0
+    },
+    "pos_one_sim": {
+      "ice_or_gl": 0.24,
+      "gl_posneg": 0.24,
+      "v10": 0.18,
+      "v9": 0.09,
+      "cp": 0.09,
+      "v11": 0.06,
+      "s2fp": 0.10,
+      "dreams": 0.0,
+      "isomercross": 0.0
+    },
+    "blind_with_glpn": {
+      "gl_posneg": 0.32,
+      "v10": 0.26,
+      "v9": 0.11,
+      "cp": 0.10,
+      "v11": 0.09,
+      "s2fp": 0.12,
+      "dreams": 0.0,
+      "isomercross": 0.0
+    },
+    "blind_no_glpn": {
+      "v10": 0.42,
+      "v9": 0.19,
+      "cp": 0.14,
+      "v11": 0.13,
+      "s2fp": 0.12,
+      "dreams": 0.0,
+      "isomercross": 0.0
+    }
+  },
+  "swap": {
+    "enabled": true,
+    "lib_guard": 0.825,
+    "start_max_h": 8.80,
+    "abort_h": 8.90,
+    "enable_blind_swap": true,
+    "cap_blind": 15,
+    "blind_use_gl_posneg": true,
+    "blind_use_s2fp": true,
+    "blind_consensus_mode": "base4_veto",
+    "blind_min_agree": 5,
+    "blind_veto_min_z": 0.0,
+    "blind_glpn_min_margin": 0.0,
+    "blind_min_margin": 0.0,
+    "blind_rank_by": "fused_margin",
+    "blind_weights": {
+      "gl_posneg": 0.32,
+      "v10": 0.26,
+      "v9": 0.11,
+      "cp": 0.10,
+      "v11": 0.09,
+      "s2fp": 0.12
+    },
+    "enable_covered_swap": false,
+    "cap_covered": 0,
+    "covered_min_margin": 0.50
+  }
+}

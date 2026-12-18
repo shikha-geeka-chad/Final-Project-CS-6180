@@ -1,0 +1,18 @@
+{
+  "experiment": "Class 2 spectrum to fingerprint and molecular descriptor prediction",
+  "architecture": "Four-layer 256-wide mass-aware Transformer spectrum encoder initialized from internal spectrum_smiles_mass_encoding_v2 best checkpoint, plus Morgan fingerprint, categorical ring-count, and chemical-group heads",
+  "training_rows_each_epoch": 2337266,
+  "training_structures": 266155,
+  "epochs": 3,
+  "batch_size": 192,
+  "fingerprint": {"radius": 2, "bits": 512, "include_chirality": false},
+  "auxiliary_targets": ["total ring count", "aromatic ring count", "aliphatic ring count", "alcohol", "aromatic ring", "amine", "carboxylic acid or carboxylate"],
+  "loss_weights": {"fingerprint_bce": 1.0, "ring_count_cross_entropy": 0.1, "group_bce": 0.1},
+  "checkpoint_selection": "minimum molecule-averaged fingerprint bit-MSE on existing Class 2 200-identity tune set",
+  "mass_source": "Measured precursor_mz, adduct and charge; neutral mass is query-derived and not neural-predicted",
+  "candidate_mass_window_ppm": 10,
+  "candidate_scoring": "soft Tanimoto plus fixed 0.1 within-query z-score weight each for ring and chemical-group log likelihood",
+  "fixed_v1_used_for_selection": false,
+  "final_holdout_used": false,
+  "training": "all 2,337,266 eligible spectrum rows once per epoch; no external spectrum data"
+}

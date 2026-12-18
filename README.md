@@ -34,8 +34,9 @@ It prints the headline private MRR, the baseline, and the difference. It does no
 | Metric implementation | `code/metric.py`, function `compute_mrr_at_25`. Needs RDKit 2026.03.3, the contest version. |
 | Headline method | `code/ace_v17_ext.py` (`super_graph_bridge_v17`) and `code/ace_v14_pubchem_scanner.py` |
 | Notebook that submits that method | `code/build_v17_gold.py` |
-| Checkpoints and the rest of the training code | Private Hugging Face repo `knis27/enveda-casmi26-ace-kit` (about 5.7 GB). Not copied here. |
+| Training code, Ace families and the earlier pod experiments | `train/README.md`. Weights are not in this repo. Checkpoints stay in the private Hugging Face repo `knis27/enveda-casmi26-ace-kit`. |
 | Longer notes on runs that lost | `docs/negative_results.md` |
+| Models trained here, including FRIGID, and how they were ensembled | `docs/trained_models.md` |
 
 Candidate structures used by the method are public banks: PubChem (about 106 million, with a popularity prior), a virtual natural-product set (about 48 million), and open spectral libraries (GNPS, MassBank, MoNA). NIST rows were not used.
 

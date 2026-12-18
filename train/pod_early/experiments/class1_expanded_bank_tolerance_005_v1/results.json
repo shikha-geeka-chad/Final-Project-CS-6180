@@ -1,0 +1,63 @@
+{
+  "protocol": "expanded reference bank; cosine selects best reference per official key; weighted entropy reorders cosine top50; only fragment matching tolerance changed from 0.02 to 0.05 Da",
+  "tolerance_da": 0.05,
+  "evaluation_identities": 2567,
+  "baseline_error_partition_at_0p02": {
+    "truth_absent_from_cosine_top50": 31,
+    "truth_in_entropy_top25_but_not_rank1": 75,
+    "truth_rank1": 2461
+  },
+  "baseline_002": {
+    "candidate_recall_top50": 2536,
+    "rank1": 2461,
+    "top5": 2529,
+    "top25": 2536,
+    "mrr_at_25": 0.9699964516287073
+  },
+  "tolerance_005": {
+    "candidate_recall_top50": 2546,
+    "rank1": 2466,
+    "top5": 2537,
+    "top25": 2546,
+    "mrr_at_25": 0.972219692613148,
+    "error_partition": {
+      "truth_absent_from_cosine_top50": 21,
+      "truth_in_entropy_top25_but_not_rank1": 80,
+      "truth_rank1": 2466
+    }
+  },
+  "paired_changes": {
+    "mrr_delta": 0.002223240984440711,
+    "rank1_gains": 7,
+    "rank1_losses": 2,
+    "top25_gains": 10,
+    "top25_losses": 0
+  },
+  "baseline_31_candidate_misses": {
+    "candidate_list_recovered": 10,
+    "rank1": 4,
+    "top5": 8,
+    "top25": 10,
+    "still_absent_from_candidate_list": 21
+  },
+  "baseline_newly_matchable_truth_cohort": {
+    "count": 41,
+    "candidate_recall_top50": 40,
+    "top25": 40,
+    "rank1": 35
+  },
+  "wrong_candidate_strength": {
+    "queries_max_wrong_cosine_increased": 1074,
+    "mean_max_wrong_cosine_delta": 0.01827644278642906,
+    "median_max_wrong_cosine_delta": 0.0
+  },
+  "runtime_seconds": 44.78660979215056,
+  "peak_rss_mb": 1787.61328125,
+  "note": "The 31 and 75 cohorts are frozen from the 0.02 expanded-bank baseline. This confirmation set has already been inspected; results are comparative development evidence.",
+  "baseline_75_ranking_errors": {
+    "count": 75,
+    "moved_to_rank1": 3,
+    "still_rank2_to_25": 72,
+    "fell_out_of_top25": 0
+  }
+}

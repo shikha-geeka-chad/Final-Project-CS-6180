@@ -1,0 +1,75 @@
+{
+  "denominator": 300,
+  "same_official_structure_keys_and_query_spectra": true,
+  "same_candidate_budget": "32 beams for each of 1,937 development spectra",
+  "same_scoring": "official key, mean length-normalized SMILES likelihood across all query spectra, \u00b110 ppm query-derived mass, top 25",
+  "v2": {
+    "next_token_nll": 0.3863030772123376,
+    "raw_generated_strings": 61984,
+    "rdkit_parseable_strings": 61509,
+    "rdkit_parseable_percent": 99.23367320598864,
+    "molecules_with_mass_compatible_candidate": 232,
+    "correct_structure_generated_anywhere": 38,
+    "correct_at_rank1": 13,
+    "correct_within_rank5": 26,
+    "correct_within_rank25": 37,
+    "mrr_at_25": 0.05979645262145262
+  },
+  "v3": {
+    "next_token_nll": 0.3867717738702245,
+    "raw_generated_strings": 61984,
+    "rdkit_parseable_strings": 61445,
+    "rdkit_parseable_percent": 99.1304207537429,
+    "molecules_with_mass_compatible_candidate": 228,
+    "correct_structure_generated_anywhere": 31,
+    "correct_at_rank1": 10,
+    "correct_within_rank5": 24,
+    "correct_within_rank25": 31,
+    "mrr_at_25": 0.05202182539682539
+  },
+  "distinct_generated_keys_per_molecule": {
+    "v2_mean": 149.89,
+    "v3_mean": 151.31,
+    "v2_median": 143.5,
+    "v3_median": 144.0
+  },
+  "paired_changes": {
+    "correct_generated_in_pool": {
+      "gained": 6,
+      "lost": 13,
+      "both": 25,
+      "neither": 256
+    },
+    "mass_compatible_distinct_keys": {
+      "gained": 21,
+      "lost": 25,
+      "both": 207,
+      "neither": 47
+    },
+    "correct_rank_at_25": {
+      "gained": 6,
+      "lost": 12,
+      "both": 25,
+      "neither": 257
+    },
+    "correct_within_rank1": {
+      "gained": 4,
+      "lost": 7,
+      "both": 6,
+      "neither": 283
+    },
+    "correct_within_rank5": {
+      "gained": 4,
+      "lost": 6,
+      "both": 20,
+      "neither": 270
+    }
+  },
+  "mrr_per_molecule": {
+    "improved": 14,
+    "worsened": 21,
+    "unchanged": 265,
+    "mean_gain": -0.007774627224627224
+  },
+  "final_holdout_used": false
+}

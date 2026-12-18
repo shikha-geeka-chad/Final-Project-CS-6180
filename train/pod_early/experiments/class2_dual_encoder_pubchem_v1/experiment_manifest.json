@@ -1,0 +1,30 @@
+{
+  "experiment": "class2_dual_encoder_pubchem_v1",
+  "status": "trained and evaluated",
+  "code_sha256": {
+    "build_cache.py": "705d2cd424416089fb73165d2303cec90d556c7b4cada642183f36e8e24d369b",
+    "graph_features.py": "0ed70c7d5295491d9765661fcf3d9f4c0675826005d1fbf9cceeee84011e020e",
+    "model.py": "b982f34a0185a71168713b39f9d3dad807cfd0144c377b7e5257069eb40a3eee",
+    "train.py": "1561559d41280697f4f774b197f563435159770e82b32e02185a294f93cc99f0",
+    "evaluate_confirmation.py": "101b45cff5c58b84e32c5c87a8231d60a9190d109998828fb7d58604ef18dc86"
+  },
+  "artifact_sha256": {
+    "selected.pt": "8acb56354799474372313bf687020e7cf148504ad0a60f5f83124dcb3eab136f",
+    "epoch_1.pt": "94e9e17658c15ea444bef47885201103d9f95075971e4635bcb39f23c4033c36",
+    "epoch_2.pt": "3c97b0497d7a4fecb15656f18cfd48a50b77d66de73c71986e3074a6256d03d5",
+    "epoch_3.pt": "b4145dc7403c63125f08a630e4915a116fbe6c7ecc9a0d04639f69d709db28b8",
+    "confirm_candidate_embeddings.fp16.npy": "b39a723f1b0e586b3cdd787dc65fc8866b6e80b0da7e21e2b7cf61e3e9e719f3",
+    "confirmation_results.json": "037a61f071b56fa74faefa01baf57daa44df5a22d88ee81a5daceeb8c73fd34c",
+    "confirm_per_molecule_ranks.csv": "f4bb1b70baaee47d1b529f978c4fd07b2d1c6d2e52b494ead0b8542d54b31597",
+    "confirm_ranked_predictions_top25.parquet": "fa91af9c34628052cea7e2c51f5959718f31fbb825efdba09754b5edc96224ca",
+    "confirm_candidate_scores.parquet": "8a383b3fba9afb85830024232bc377b154c5ad26236b809b860f3ed643b3e0ae",
+    "dual_rank2_5_diagnostics.csv": "02d846a145c09e1f4258d2da08d993058b61eaad8cc275b96427013dd37f1e99"
+  },
+  "cache_manifest_sha256": "fbd8716c99863231aa2e7367ae3906731c67e8ff24a5121c6302c7c994d8e537",
+  "training_config_sha256": "e043c400224f58cde683f5dc3b2906abc64dac46d525b10a0e0a41d94c521de8",
+  "training_history_sha256": "58636fe1696122a11449bd1d1a3c8b83c1a8806bbe4c3a4ad46e74b0edc6495f",
+  "runtime_sha256": "e58ac72875babeabc218ba2246e1ba3505a95ff65fc81d06291a52bfd1ed4b1c",
+  "evaluation_sha256": "037a61f071b56fa74faefa01baf57daa44df5a22d88ee81a5daceeb8c73fd34c",
+  "reproducibility": "train.py resumes from latest.pt; selected.pt is fixed epoch 3; evaluation uses same full confirmation PubChem windows as clean fingerprint baseline",
+  "readme_sha256": "01196983b7005df0d42f17ff1d0a186927a79bb4e3a3faf7b2b2c50f95e7e6f7"
+}

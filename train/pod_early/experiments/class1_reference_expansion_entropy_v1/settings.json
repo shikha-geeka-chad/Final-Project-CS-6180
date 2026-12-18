@@ -1,0 +1,22 @@
+{
+  "candidate_generation": "best square-root cosine reference per official structure key, all mass-window references searched",
+  "reference_expansion": "all train.parquet rows for the frozen cross-library eligible identities, partition train or confirm",
+  "removed_cap": "the source corpus was capped at 2 rows per (official structure key, library, ionization mode), then the actual reference index retained only the first row per group; expansion uses every eligible source acquisition",
+  "same_library_same_identity_exclusion": true,
+  "same_ionization_mode": true,
+  "neutral_mass_window_ppm": 10.0,
+  "peak_processing": {
+    "fragment_mz_tolerance_da": 0.02,
+    "minimum_relative_intensity": 0.005,
+    "maximum_peaks": 256,
+    "maximum_fragment_mz_above_precursor_da": 2.0,
+    "intensity_transform": "sqrt(relative intensity), then L2 normalize",
+    "spectrum_similarity": "one-to-one nearest-peak aligned cosine; greedy by query-peak m/z within 0.02 Da"
+  },
+  "entropy": "existing class1_similarity_comparison_v1 score_pair, 0.02 Da one-to-one nearest peak alignment",
+  "reference_aggregation": "maximum cosine over all references per candidate/query; weighted entropy scores the cosine-selected reference",
+  "query_aggregation": "one frozen query spectrum per confirmation identity; mean rule unchanged",
+  "candidate_limit": 50,
+  "output_limit": 25,
+  "truth_identity": "official tautomer-normalized connectivity key"
+}

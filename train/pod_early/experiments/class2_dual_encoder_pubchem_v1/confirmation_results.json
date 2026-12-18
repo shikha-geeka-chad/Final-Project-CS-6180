@@ -1,0 +1,107 @@
+{
+  "experiment": "class2_dual_encoder_pubchem_v1",
+  "evaluation": "previously inspected 200-molecule confirmation cohort; comparative development result, not untouched validation",
+  "checkpoint_epoch": 3,
+  "structures": 200,
+  "mass_window_truth_coverage": 197,
+  "candidate_structures_total": 2329539,
+  "candidate_embedding_cache": "confirm_candidate_embeddings.fp16.npy",
+  "candidate_embeddings_unique": 2262618,
+  "candidate_embedding_dtype": "float16",
+  "fp_baseline_comparator": "unchanged clean hard-negative V1 selected checkpoint; reproduced MRR@25 0.0584844286 exactly",
+  "metrics": {
+    "fp_baseline_score": {
+      "structures": 200,
+      "rank1": 8,
+      "top5": 13,
+      "top25": 43,
+      "top1000": 138,
+      "mrr25": 0.058484428560700595,
+      "mrr25_reproduces_clean_checkpoint": true,
+      "top100": 71
+    },
+    "fp_aux_score": {
+      "structures": 200,
+      "rank1": 5,
+      "top5": 14,
+      "top25": 36,
+      "top1000": 129,
+      "mrr25": 0.046471324870781386,
+      "top100": 71
+    },
+    "dual_score": {
+      "structures": 200,
+      "rank1": 58,
+      "top5": 101,
+      "top25": 145,
+      "top1000": 193,
+      "mrr25": 0.3885603042275996,
+      "top100": 176
+    },
+    "fused_beta_0.25": {
+      "structures": 200,
+      "rank1": 17,
+      "top5": 35,
+      "top25": 75,
+      "top1000": 171,
+      "mrr25": 0.13311681417997207,
+      "top100": 105
+    },
+    "fused_beta_0.50": {
+      "structures": 200,
+      "rank1": 27,
+      "top5": 72,
+      "top25": 115,
+      "top1000": 188,
+      "mrr25": 0.23653988941485074,
+      "top100": 147
+    },
+    "fused_beta_0.75": {
+      "structures": 200,
+      "rank1": 50,
+      "top5": 102,
+      "top25": 145,
+      "top1000": 194,
+      "mrr25": 0.36756914875312546,
+      "top100": 171
+    }
+  },
+  "runtime_seconds": 85.34172146674246,
+  "peak_gpu_memory_bytes": 226236928,
+  "peak_gpu_reserved_bytes": 322961408,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "outputs": [
+    "confirm_per_molecule_ranks.csv",
+    "confirm_ranked_predictions_top25.parquet",
+    "confirm_candidate_scores.parquet"
+  ],
+  "paired_dual_vs_unchanged_fp_baseline": {
+    "rank1": {
+      "gains": 54,
+      "losses": 4,
+      "both_correct": 4
+    },
+    "top5": {
+      "gains": 92,
+      "losses": 4,
+      "both_correct": 9
+    },
+    "top25": {
+      "gains": 105,
+      "losses": 3,
+      "both_correct": 40
+    }
+  },
+  "query_spectra": 258,
+  "rank2_to_5_diagnostic": {
+    "molecules": 43,
+    "cosine_gap_definition": "rank-1 mean query-to-candidate cosine minus the truth mean cosine; query scores are averaged over all spectra of a molecule",
+    "mean_cosine_gap": 0.015705225079558568,
+    "median_cosine_gap": 0.0119074583053588,
+    "std_cosine_gap": 0.012568239583874768,
+    "mean_morgan512_tanimoto_rank1_vs_truth": 0.38059133909486376,
+    "median_morgan512_tanimoto_rank1_vs_truth": 0.3333333333333333,
+    "std_morgan512_tanimoto_rank1_vs_truth": 0.20194103100458966,
+    "per_molecule_file": "dual_rank2_5_diagnostics.csv"
+  }
+}

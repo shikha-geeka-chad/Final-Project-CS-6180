@@ -1,0 +1,119 @@
+{
+  "experiment": "class2_dual_encoder_pubchem_v2",
+  "evaluation": "previously inspected 200-molecule confirmation cohort; comparative development only",
+  "checkpoint_epoch": 3,
+  "query_spectra": 258,
+  "structures": 200,
+  "mass_window_truth_coverage": 197,
+  "distinct_candidate_pool_entries": 2329539,
+  "candidate_embedding_unique_structures": 2262618,
+  "metrics": {
+    "dual_v1": {
+      "rank1": 58,
+      "top5": 101,
+      "top25": 145,
+      "top100": 176,
+      "top1000": 193,
+      "mrr25": 0.3885603042275996
+    },
+    "dual_v2": {
+      "rank1": 65,
+      "top5": 131,
+      "top25": 164,
+      "top100": 184,
+      "top1000": 194,
+      "mrr25": 0.4647877110989323
+    },
+    "fp_aux_v2": {
+      "rank1": 3,
+      "top5": 15,
+      "top25": 34,
+      "top100": 65,
+      "top1000": 133,
+      "mrr25": 0.0428008627294618
+    },
+    "fused_beta_0.25": {
+      "rank1": 23,
+      "top5": 50,
+      "top25": 95,
+      "top100": 130,
+      "top1000": 177,
+      "mrr25": 0.18548030404520172
+    },
+    "fused_beta_0.50": {
+      "rank1": 47,
+      "top5": 102,
+      "top25": 143,
+      "top100": 168,
+      "top1000": 193,
+      "mrr25": 0.358436047060618
+    },
+    "fused_beta_0.75": {
+      "rank1": 62,
+      "top5": 123,
+      "top25": 162,
+      "top100": 181,
+      "top1000": 193,
+      "mrr25": 0.4534727867098576
+    }
+  },
+  "paired_v2_vs_v1_dual": {
+    "1": {
+      "gains": 26,
+      "losses": 19,
+      "both": 39
+    },
+    "5": {
+      "gains": 37,
+      "losses": 7,
+      "both": 94
+    },
+    "25": {
+      "gains": 22,
+      "losses": 3,
+      "both": 142
+    },
+    "100": {
+      "gains": 11,
+      "losses": 3,
+      "both": 173
+    }
+  },
+  "formula_head_diagnostics": {
+    "normalized_descriptor_mae": 0.021858513355255127,
+    "element_count_mae_by_symbol": {
+      "C": 0.010202922858297825,
+      "H": 0.015469396486878395,
+      "N": 0.03333962336182594,
+      "O": 0.0401727519929409,
+      "P": 0.0019312313525006175,
+      "S": 0.028629325330257416,
+      "F": 0.03465281426906586,
+      "Cl": 0.014919443055987358,
+      "Br": 0.004292100667953491,
+      "I": 0.001269511179998517
+    },
+    "ring_count_mae": 0.037320949137210846,
+    "aromatic_ring_count_mae": 0.04010211303830147,
+    "exact_elemental_formula_fraction": 0.035,
+    "exact_all_12_descriptors_fraction": 0.025,
+    "validation_inputs": "spectra and allowed metadata only; formula labels used only for reported diagnostics"
+  },
+  "evaluation_runtime_seconds": 33.88102520816028,
+  "peak_gpu_memory_bytes": 99358720,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "fusion_weights_fixed_without_confirmation_tuning": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "outputs": [
+    "confirm_ranked_predictions_top100.parquet",
+    "confirm_ranked_predictions_top25_v2.parquet",
+    "confirm_ranked_predictions_fused_beta_0.25.parquet",
+    "confirm_ranked_predictions_fused_beta_0.50.parquet",
+    "confirm_ranked_predictions_fused_beta_0.75.parquet",
+    "confirm_candidate_scores_v2.parquet",
+    "confirm_per_molecule_ranks_v2.csv"
+  ]
+}

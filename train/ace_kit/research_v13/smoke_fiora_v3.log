@@ -1,0 +1,5 @@
+[init] Ace-FIORA-v3-HardContr | fold=0 | GPU=NVIDIA GeForce RTX 5090 | warm_start=fiora_posneg_v2_fold0_fp16.pt | n_decoys=6H+6R | tau=0.055 cw=0.9
+[data] fold=0 ready in 40.7s | total_specs=1,309,709 | hard_mining={'formulas_mined': 26750, 'mols_mined': 553233, 'mean_top1_tanimoto': 0.5305, 'mine_s': 3.13} | val_jobs_sel=16,731 all=26,327 | LEAKS=0
+  [eval ep 00 (v2 base)] sel=0.82564 | comp=0.75626 (neg=0.78009 na=0.69253 pos=0.77039) | tt=0.95449 (29.4s)
+[f0 ep 01/01] tot=1.0077 | cos=0.6247 ent=0.5080 rk=0.6196 mg=0.0355 hard_r1=0.8032 | lr=2.40e-06 | 2.4s
+[smoke] PASS! sel=0.82167 comp=0.75194 tt=0.95116

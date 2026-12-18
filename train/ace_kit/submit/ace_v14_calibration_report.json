@@ -1,0 +1,1475 @@
+{
+  "anchor": "FPNet identity-fold + popularity proxy, not the 0.532 baseline",
+  "external": {
+    "val_enveda_np": {
+      "n": 250,
+      "retrieved": 249,
+      "anchor_top25": 247,
+      "anchor": 0.8011231601731602,
+      "guarded": {
+        "mrr": 0.8051231601731602,
+        "delta": 0.004,
+        "ci95": [
+          0.0,
+          0.01
+        ],
+        "changed": 2,
+        "wins": 2,
+        "losses": 0,
+        "neutral_changes": 0
+      },
+      "tail_only": {
+        "mrr": 0.8011231601731602,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "changed": 0,
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 0
+      },
+      "fp3": {
+        "mrr": 0.6364521494845023,
+        "delta": -0.16467101068865775,
+        "ci95": [
+          -0.21297329933138756,
+          -0.11672899409414121
+        ],
+        "changed": 246,
+        "wins": 28,
+        "losses": 101,
+        "neutral_changes": 117
+      },
+      "graph": {
+        "mrr": 0.43390651097186567,
+        "delta": -0.3672166492012945,
+        "ci95": [
+          -0.4146407588363836,
+          -0.316298026471685
+        ],
+        "changed": 249,
+        "wins": 17,
+        "losses": 168,
+        "neutral_changes": 64
+      },
+      "blend": {
+        "mrr": 0.5596620595091183,
+        "delta": -0.24146110066404186,
+        "ci95": [
+          -0.2893396619067207,
+          -0.18869099933563172
+        ],
+        "changed": 247,
+        "wins": 23,
+        "losses": 136,
+        "neutral_changes": 88
+      },
+      "guarded_by_mode": {
+        "dual_mode": {
+          "n": 130,
+          "mrr": 0.8157142857142857,
+          "delta": 0.0038461538461538464,
+          "ci95": [
+            0.0,
+            0.011538461538461539
+          ],
+          "changed": 1,
+          "wins": 1,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "neg_only": {
+          "n": 18,
+          "mrr": 0.6717171717171717,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "pos_only": {
+          "n": 102,
+          "mrr": 0.8151669000933706,
+          "delta": 0.004901960784313725,
+          "ci95": [
+            0.0,
+            0.014705882352941176
+          ],
+          "changed": 1,
+          "wins": 1,
+          "losses": 0,
+          "neutral_changes": 0
+        }
+      }
+    },
+    "val_fold0_np": {
+      "n": 1000,
+      "retrieved": 261,
+      "anchor_top25": 241,
+      "anchor": 0.16043198786507612,
+      "guarded": {
+        "mrr": 0.16118198786507612,
+        "delta": 0.00075,
+        "ci95": [
+          -0.001,
+          0.003
+        ],
+        "changed": 18,
+        "wins": 2,
+        "losses": 1,
+        "neutral_changes": 15
+      },
+      "tail_only": {
+        "mrr": 0.16068198786507612,
+        "delta": 0.00025,
+        "ci95": [
+          0.0,
+          0.00075
+        ],
+        "changed": 5,
+        "wins": 1,
+        "losses": 0,
+        "neutral_changes": 4
+      },
+      "fp3": {
+        "mrr": 0.14906489295728426,
+        "delta": -0.01136709490779184,
+        "ci95": [
+          -0.02260545979294221,
+          0.0004839730027893313
+        ],
+        "changed": 944,
+        "wins": 54,
+        "losses": 76,
+        "neutral_changes": 814
+      },
+      "graph": {
+        "mrr": 0.16229088214267748,
+        "delta": 0.0018588942776013705,
+        "ci95": [
+          -0.01004996088000631,
+          0.012908383103287317
+        ],
+        "changed": 945,
+        "wins": 71,
+        "losses": 63,
+        "neutral_changes": 811
+      },
+      "blend": {
+        "mrr": 0.17363784399724802,
+        "delta": 0.013205856132171923,
+        "ci95": [
+          0.001792586097360673,
+          0.024974765542872156
+        ],
+        "changed": 945,
+        "wins": 74,
+        "losses": 55,
+        "neutral_changes": 816
+      },
+      "guarded_by_mode": {
+        "dual_mode": {
+          "n": 350,
+          "mrr": 0.21160763839335264,
+          "delta": 0.0035714285714285713,
+          "ci95": [
+            0.0,
+            0.009285714285714286
+          ],
+          "changed": 6,
+          "wins": 2,
+          "losses": 0,
+          "neutral_changes": 4
+        },
+        "na_k": {
+          "n": 9,
+          "mrr": 0.16666666666666666,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "neg_only": {
+          "n": 100,
+          "mrr": 0.20642399267399267,
+          "delta": -0.005,
+          "ci95": [
+            -0.015,
+            0.0
+          ],
+          "changed": 2,
+          "wins": 0,
+          "losses": 1,
+          "neutral_changes": 1
+        },
+        "pos_only": {
+          "n": 541,
+          "mrr": 0.12010520362292677,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 10,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 10
+        }
+      }
+    },
+    "val_fold0_timstof": {
+      "n": 500,
+      "retrieved": 0,
+      "anchor_top25": 0,
+      "anchor": 0.0,
+      "guarded": {
+        "mrr": 0.0,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "changed": 11,
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 11
+      },
+      "tail_only": {
+        "mrr": 0.0,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "changed": 3,
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 3
+      },
+      "fp3": {
+        "mrr": 0.0,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "changed": 499,
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 499
+      },
+      "graph": {
+        "mrr": 0.0,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "changed": 498,
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 498
+      },
+      "blend": {
+        "mrr": 0.0,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "changed": 499,
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 499
+      },
+      "guarded_by_mode": {
+        "dual_mode": {
+          "n": 220,
+          "mrr": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 3,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 3
+        },
+        "na_k": {
+          "n": 2,
+          "mrr": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "neg_only": {
+          "n": 100,
+          "mrr": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 1,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 1
+        },
+        "pos_only": {
+          "n": 178,
+          "mrr": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 7,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 7
+        }
+      }
+    }
+  },
+  "closed": {
+    "val_enveda_np": {
+      "n": 250,
+      "retrieved": 250,
+      "anchor_top25": 248,
+      "anchor": 0.8027898268398269,
+      "guarded": {
+        "mrr": 0.8067898268398269,
+        "delta": 0.004,
+        "ci95": [
+          0.0,
+          0.01
+        ],
+        "changed": 2,
+        "wins": 2,
+        "losses": 0,
+        "neutral_changes": 0
+      },
+      "tail_only": {
+        "mrr": 0.8027898268398269,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "changed": 0,
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 0
+      },
+      "fp3": {
+        "mrr": 0.6382530152853682,
+        "delta": -0.1645368115544586,
+        "ci95": [
+          -0.2129979910449028,
+          -0.11644775676937445
+        ],
+        "changed": 246,
+        "wins": 29,
+        "losses": 102,
+        "neutral_changes": 115
+      },
+      "graph": {
+        "mrr": 0.4326505314568473,
+        "delta": -0.3701392953829796,
+        "ci95": [
+          -0.41781495590958756,
+          -0.3189826575106181
+        ],
+        "changed": 249,
+        "wins": 17,
+        "losses": 169,
+        "neutral_changes": 63
+      },
+      "blend": {
+        "mrr": 0.561619148041501,
+        "delta": -0.2411706787983259,
+        "ci95": [
+          -0.2901338970245441,
+          -0.1885580785309462
+        ],
+        "changed": 247,
+        "wins": 23,
+        "losses": 136,
+        "neutral_changes": 88
+      },
+      "guarded_by_mode": {
+        "dual_mode": {
+          "n": 130,
+          "mrr": 0.8195604395604396,
+          "delta": 0.0038461538461538464,
+          "ci95": [
+            0.0,
+            0.011538461538461539
+          ],
+          "changed": 1,
+          "wins": 1,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "neg_only": {
+          "n": 18,
+          "mrr": 0.6717171717171717,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "pos_only": {
+          "n": 102,
+          "mrr": 0.8143499066293184,
+          "delta": 0.004901960784313725,
+          "ci95": [
+            0.0,
+            0.014705882352941176
+          ],
+          "changed": 1,
+          "wins": 1,
+          "losses": 0,
+          "neutral_changes": 0
+        }
+      }
+    },
+    "val_fold0_np": {
+      "n": 1000,
+      "retrieved": 986,
+      "anchor_top25": 963,
+      "anchor": 0.7587736252309781,
+      "guarded": {
+        "mrr": 0.7691569585643114,
+        "delta": 0.010383333333333333,
+        "ci95": [
+          0.005883333333333334,
+          0.015800416666666667
+        ],
+        "changed": 24,
+        "wins": 21,
+        "losses": 2,
+        "neutral_changes": 1
+      },
+      "tail_only": {
+        "mrr": 0.7598236252309781,
+        "delta": 0.0010500000000000002,
+        "ci95": [
+          0.0001666666666666667,
+          0.002133749999999998
+        ],
+        "changed": 6,
+        "wins": 5,
+        "losses": 1,
+        "neutral_changes": 0
+      },
+      "fp3": {
+        "mrr": 0.7582564587444383,
+        "delta": -0.0005171664865398888,
+        "ci95": [
+          -0.01994292235426907,
+          0.019318188384328083
+        ],
+        "changed": 953,
+        "wins": 193,
+        "losses": 188,
+        "neutral_changes": 572
+      },
+      "graph": {
+        "mrr": 0.8082470059880966,
+        "delta": 0.049473380757118476,
+        "ci95": [
+          0.03003761884914042,
+          0.0684226151435321
+        ],
+        "changed": 954,
+        "wins": 224,
+        "losses": 133,
+        "neutral_changes": 597
+      },
+      "blend": {
+        "mrr": 0.8390783025582949,
+        "delta": 0.08030467732731665,
+        "ci95": [
+          0.062897561573918,
+          0.09771436337248063
+        ],
+        "changed": 952,
+        "wins": 227,
+        "losses": 88,
+        "neutral_changes": 637
+      },
+      "guarded_by_mode": {
+        "dual_mode": {
+          "n": 350,
+          "mrr": 0.7621435480952287,
+          "delta": 0.017761904761904763,
+          "ci95": [
+            0.007142857142857143,
+            0.03019523809523807
+          ],
+          "changed": 14,
+          "wins": 12,
+          "losses": 1,
+          "neutral_changes": 1
+        },
+        "na_k": {
+          "n": 9,
+          "mrr": 0.4166666666666667,
+          "delta": 0.07407407407407408,
+          "ci95": [
+            0.0,
+            0.2222222222222222
+          ],
+          "changed": 1,
+          "wins": 1,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "neg_only": {
+          "n": 100,
+          "mrr": 0.6811620879120878,
+          "delta": -0.005,
+          "ci95": [
+            -0.015,
+            0.0
+          ],
+          "changed": 1,
+          "wins": 0,
+          "losses": 1,
+          "neutral_changes": 0
+        },
+        "pos_only": {
+          "n": 541,
+          "mrr": 0.7958234897223154,
+          "delta": 0.0073937153419593345,
+          "ci95": [
+            0.0027726432532347504,
+            0.012939001848428836
+          ],
+          "changed": 8,
+          "wins": 8,
+          "losses": 0,
+          "neutral_changes": 0
+        }
+      }
+    },
+    "val_fold0_timstof": {
+      "n": 500,
+      "retrieved": 500,
+      "anchor_top25": 498,
+      "anchor": 0.8586146764346764,
+      "guarded": {
+        "mrr": 0.871781343101343,
+        "delta": 0.013166666666666669,
+        "ci95": [
+          0.006,
+          0.021333333333333336
+        ],
+        "changed": 12,
+        "wins": 12,
+        "losses": 0,
+        "neutral_changes": 0
+      },
+      "tail_only": {
+        "mrr": 0.8597813431013431,
+        "delta": 0.0011666666666666668,
+        "ci95": [
+          0.0,
+          0.0028333333333333335
+        ],
+        "changed": 3,
+        "wins": 3,
+        "losses": 0,
+        "neutral_changes": 0
+      },
+      "fp3": {
+        "mrr": 0.8627333333333334,
+        "delta": 0.004118656898656898,
+        "ci95": [
+          -0.022094455128205133,
+          0.02904659249084248
+        ],
+        "changed": 499,
+        "wins": 82,
+        "losses": 73,
+        "neutral_changes": 344
+      },
+      "graph": {
+        "mrr": 0.9278212698412699,
+        "delta": 0.06920659340659341,
+        "ci95": [
+          0.04305925213675214,
+          0.0935399267399267
+        ],
+        "changed": 498,
+        "wins": 96,
+        "losses": 36,
+        "neutral_changes": 366
+      },
+      "blend": {
+        "mrr": 0.9490507936507937,
+        "delta": 0.09043611721611723,
+        "ci95": [
+          0.0675198253968254,
+          0.11226293956043956
+        ],
+        "changed": 499,
+        "wins": 100,
+        "losses": 17,
+        "neutral_changes": 382
+      },
+      "guarded_by_mode": {
+        "dual_mode": {
+          "n": 220,
+          "mrr": 0.8832284382284381,
+          "delta": 0.020075757575757577,
+          "ci95": [
+            0.006818181818181818,
+            0.035227272727272725
+          ],
+          "changed": 8,
+          "wins": 8,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "na_k": {
+          "n": 2,
+          "mrr": 0.75,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "neg_only": {
+          "n": 100,
+          "mrr": 0.8004285714285715,
+          "delta": 0.011666666666666667,
+          "ci95": [
+            0.0,
+            0.03
+          ],
+          "changed": 2,
+          "wins": 2,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "pos_only": {
+          "n": 178,
+          "mrr": 0.8990874044806629,
+          "delta": 0.0056179775280898875,
+          "ci95": [
+            0.0,
+            0.014044943820224719
+          ],
+          "changed": 2,
+          "wins": 2,
+          "losses": 0,
+          "neutral_changes": 0
+        }
+      }
+    }
+  },
+  "test_mode_counts": {
+    "dual_mode": 97,
+    "pos_only": 271,
+    "neg_only": 27,
+    "na_k": 5
+  },
+  "pubchem_106m_recall": {
+    "val_enveda_np": {
+      "n": 250,
+      "raw_key_in_window": 243,
+      "empty_windows": 4,
+      "primary": {
+        "mrr": 0.84072673992674,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 200,
+          "5": 224,
+          "25": 227,
+          "40": 228
+        },
+        "gained_25": 0,
+        "lost_25": 0,
+        "answer_rank_changed": 0
+      },
+      "mass": {
+        "mrr": 0.84072673992674,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 200,
+          "5": 224,
+          "25": 227,
+          "40": 228
+        },
+        "gained_25": 0,
+        "lost_25": 0,
+        "answer_rank_changed": 0
+      },
+      "mass_no_pop": {
+        "mrr": 0.46782459101703544,
+        "delta": -0.37290214890970447,
+        "ci95": [
+          -0.42909386429658564,
+          -0.32031563409145486
+        ],
+        "wins": 8,
+        "losses": 133,
+        "neutral_changes": 1,
+        "hit_counts": {
+          "1": 91,
+          "5": 150,
+          "25": 194,
+          "40": 194
+        },
+        "gained_25": 5,
+        "lost_25": 38,
+        "answer_rank_changed": 142
+      },
+      "fpnet_only": {
+        "mrr": 0.7764777777777778,
+        "delta": -0.06424896214896215,
+        "ci95": [
+          -0.10300022588522588,
+          -0.030340079365079396
+        ],
+        "wins": 16,
+        "losses": 41,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 174,
+          "5": 219,
+          "25": 223,
+          "40": 223
+        },
+        "gained_25": 6,
+        "lost_25": 10,
+        "answer_rank_changed": 57
+      },
+      "distinct": {
+        "mrr": 0.8618934065934065,
+        "delta": 0.021166666666666663,
+        "ci95": [
+          0.0105,
+          0.033
+        ],
+        "wins": 14,
+        "losses": 0,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 200,
+          "5": 237,
+          "25": 241,
+          "40": 242
+        },
+        "gained_25": 14,
+        "lost_25": 0,
+        "answer_rank_changed": 14
+      },
+      "mass_graph": {
+        "mrr": 0.8403444444444444,
+        "delta": -0.00038229548229548274,
+        "ci95": [
+          -0.0182675,
+          0.016185561660561655
+        ],
+        "wins": 13,
+        "losses": 14,
+        "neutral_changes": 1,
+        "hit_counts": {
+          "1": 200,
+          "5": 222,
+          "25": 227,
+          "40": 228
+        },
+        "gained_25": 0,
+        "lost_25": 0,
+        "answer_rank_changed": 28
+      },
+      "distinct_graph": {
+        "mrr": 0.8763528987352517,
+        "delta": 0.03562615880851175,
+        "ci95": [
+          0.01278684784170078,
+          0.05847482181217473
+        ],
+        "wins": 30,
+        "losses": 13,
+        "neutral_changes": 1,
+        "hit_counts": {
+          "1": 208,
+          "5": 233,
+          "25": 241,
+          "40": 242
+        },
+        "gained_25": 14,
+        "lost_25": 0,
+        "answer_rank_changed": 44
+      },
+      "rank2_rescue": {
+        "fpnet_only": {
+          "anchor_mrr": 0.7764777777777778,
+          "mrr": 0.7824777777777778,
+          "delta": 0.006,
+          "ci95": [
+            0.0,
+            0.014
+          ],
+          "changed": 3,
+          "wins": 3,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "primary": {
+          "anchor_mrr": 0.84072673992674,
+          "mrr": 0.84072673992674,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "external": {
+          "anchor_mrr": 0.8011231601731602,
+          "mrr": 0.8051231601731602,
+          "delta": 0.004,
+          "ci95": [
+            0.0,
+            0.01
+          ],
+          "changed": 2,
+          "wins": 2,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "closed": {
+          "anchor_mrr": 0.8027898268398269,
+          "mrr": 0.8047898268398269,
+          "delta": 0.002,
+          "ci95": [
+            0.0,
+            0.006
+          ],
+          "changed": 1,
+          "wins": 1,
+          "losses": 0,
+          "neutral_changes": 0
+        }
+      },
+      "graph_challenge": {
+        "fpnet_only": {
+          "anchor_mrr": 0.7764777777777778,
+          "mrr": 0.7824777777777778,
+          "delta": 0.006,
+          "ci95": [
+            -0.002,
+            0.016
+          ],
+          "changed": 6,
+          "wins": 4,
+          "losses": 1,
+          "neutral_changes": 1
+        },
+        "primary": {
+          "anchor_mrr": 0.84072673992674,
+          "mrr": 0.8440600732600733,
+          "delta": 0.003333333333333333,
+          "ci95": [
+            -0.0013333333333333335,
+            0.01
+          ],
+          "changed": 5,
+          "wins": 2,
+          "losses": 1,
+          "neutral_changes": 2
+        },
+        "external": {
+          "anchor_mrr": 0.8011231601731602,
+          "mrr": 0.8103231601731602,
+          "delta": 0.009200000000000002,
+          "ci95": [
+            0.0018666666666666666,
+            0.020009999999999944
+          ],
+          "changed": 6,
+          "wins": 4,
+          "losses": 1,
+          "neutral_changes": 1
+        },
+        "closed": {
+          "anchor_mrr": 0.8027898268398269,
+          "mrr": 0.8119898268398268,
+          "delta": 0.009200000000000002,
+          "ci95": [
+            0.0018666666666666666,
+            0.020009999999999944
+          ],
+          "changed": 6,
+          "wins": 4,
+          "losses": 1,
+          "neutral_changes": 1
+        }
+      }
+    },
+    "val_fold0_np": {
+      "n": 1000,
+      "raw_key_in_window": 863,
+      "empty_windows": 0,
+      "primary": {
+        "mrr": 0.5057864663520697,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 398,
+          "5": 653,
+          "25": 754,
+          "40": 757
+        },
+        "gained_25": 0,
+        "lost_25": 0,
+        "answer_rank_changed": 0
+      },
+      "mass": {
+        "mrr": 0.5131848992212301,
+        "delta": 0.007398432869160423,
+        "ci95": [
+          0.00306458407102873,
+          0.012280972079820762
+        ],
+        "wins": 28,
+        "losses": 11,
+        "neutral_changes": 1,
+        "hit_counts": {
+          "1": 404,
+          "5": 663,
+          "25": 760,
+          "40": 763
+        },
+        "gained_25": 8,
+        "lost_25": 2,
+        "answer_rank_changed": 40
+      },
+      "mass_no_pop": {
+        "mrr": 0.388725085832005,
+        "delta": -0.11706138052006472,
+        "ci95": [
+          -0.13788532752102858,
+          -0.0954618837814933
+        ],
+        "wins": 135,
+        "losses": 361,
+        "neutral_changes": 5,
+        "hit_counts": {
+          "1": 277,
+          "5": 542,
+          "25": 685,
+          "40": 706
+        },
+        "gained_25": 13,
+        "lost_25": 82,
+        "answer_rank_changed": 501
+      },
+      "fpnet_only": {
+        "mrr": 0.3811647153384298,
+        "delta": -0.12462175101363991,
+        "ci95": [
+          -0.14835697567966222,
+          -0.10054791373128133
+        ],
+        "wins": 149,
+        "losses": 383,
+        "neutral_changes": 9,
+        "hit_counts": {
+          "1": 266,
+          "5": 525,
+          "25": 688,
+          "40": 702
+        },
+        "gained_25": 27,
+        "lost_25": 93,
+        "answer_rank_changed": 541
+      },
+      "distinct": {
+        "mrr": 0.5179604964456432,
+        "delta": 0.012174030093573436,
+        "ci95": [
+          0.007282816193782139,
+          0.01753469757411921
+        ],
+        "wins": 54,
+        "losses": 11,
+        "neutral_changes": 12,
+        "hit_counts": {
+          "1": 404,
+          "5": 673,
+          "25": 786,
+          "40": 801
+        },
+        "gained_25": 34,
+        "lost_25": 2,
+        "answer_rank_changed": 77
+      },
+      "mass_graph": {
+        "mrr": 0.5742230342756659,
+        "delta": 0.06843656792359613,
+        "ci95": [
+          0.0560106440833381,
+          0.08125344468129647
+        ],
+        "wins": 241,
+        "losses": 37,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 470,
+          "5": 711,
+          "25": 763,
+          "40": 763
+        },
+        "gained_25": 11,
+        "lost_25": 2,
+        "answer_rank_changed": 278
+      },
+      "distinct_graph": {
+        "mrr": 0.5900484205683041,
+        "delta": 0.08426195421623442,
+        "ci95": [
+          0.07114273338888065,
+          0.09744140505769058
+        ],
+        "wins": 280,
+        "losses": 33,
+        "neutral_changes": 2,
+        "hit_counts": {
+          "1": 481,
+          "5": 733,
+          "25": 799,
+          "40": 801
+        },
+        "gained_25": 46,
+        "lost_25": 1,
+        "answer_rank_changed": 315
+      },
+      "rank2_rescue": {
+        "fpnet_only": {
+          "anchor_mrr": 0.3811647153384298,
+          "mrr": 0.3861647153384298,
+          "delta": 0.005,
+          "ci95": [
+            0.002,
+            0.008
+          ],
+          "changed": 19,
+          "wins": 10,
+          "losses": 0,
+          "neutral_changes": 9
+        },
+        "primary": {
+          "anchor_mrr": 0.5057864663520697,
+          "mrr": 0.5057864663520697,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "external": {
+          "anchor_mrr": 0.16043198786507612,
+          "mrr": 0.20441413072221895,
+          "delta": 0.04398214285714286,
+          "ci95": [
+            0.035435267857142856,
+            0.053010714285714224
+          ],
+          "changed": 113,
+          "wins": 88,
+          "losses": 1,
+          "neutral_changes": 24
+        },
+        "closed": {
+          "anchor_mrr": 0.7587736252309781,
+          "mrr": 0.7587164823738354,
+          "delta": -5.714285714285716e-05,
+          "ci95": [
+            -0.0010333333333333334,
+            0.0012999999999999997
+          ],
+          "changed": 29,
+          "wins": 1,
+          "losses": 5,
+          "neutral_changes": 23
+        }
+      },
+      "graph_challenge": {
+        "fpnet_only": {
+          "anchor_mrr": 0.3811647153384298,
+          "mrr": 0.4001248163485308,
+          "delta": 0.018960101010101014,
+          "ci95": [
+            0.012431666666666667,
+            0.02625039141414141
+          ],
+          "changed": 40,
+          "wins": 28,
+          "losses": 0,
+          "neutral_changes": 12
+        },
+        "primary": {
+          "anchor_mrr": 0.5057864663520697,
+          "mrr": 0.5273284003984156,
+          "delta": 0.02154193404634581,
+          "ci95": [
+            0.014624798351158647,
+            0.028950944741532977
+          ],
+          "changed": 44,
+          "wins": 34,
+          "losses": 0,
+          "neutral_changes": 10
+        },
+        "external": {
+          "anchor_mrr": 0.16043198786507612,
+          "mrr": 0.1981819878650761,
+          "delta": 0.03775,
+          "ci95": [
+            0.02625,
+            0.0495
+          ],
+          "changed": 46,
+          "wins": 40,
+          "losses": 0,
+          "neutral_changes": 6
+        },
+        "closed": {
+          "anchor_mrr": 0.7587736252309781,
+          "mrr": 0.7631027918976448,
+          "delta": 0.004329166666666667,
+          "ci95": [
+            0.0013291666666666666,
+            0.007835312499999988
+          ],
+          "changed": 13,
+          "wins": 9,
+          "losses": 3,
+          "neutral_changes": 1
+        }
+      }
+    },
+    "val_fold0_timstof": {
+      "n": 500,
+      "raw_key_in_window": 474,
+      "empty_windows": 0,
+      "primary": {
+        "mrr": 0.578876708609588,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 223,
+          "5": 370,
+          "25": 440,
+          "40": 442
+        },
+        "gained_25": 0,
+        "lost_25": 0,
+        "answer_rank_changed": 0
+      },
+      "mass": {
+        "mrr": 0.578011958272206,
+        "delta": -0.0008647503373819165,
+        "ci95": [
+          -0.005,
+          0.0015176052631578902
+        ],
+        "wins": 3,
+        "losses": 1,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 222,
+          "5": 370,
+          "25": 441,
+          "40": 443
+        },
+        "gained_25": 1,
+        "lost_25": 0,
+        "answer_rank_changed": 4
+      },
+      "mass_no_pop": {
+        "mrr": 0.6132865018315018,
+        "delta": 0.03440979322191397,
+        "ci95": [
+          0.014915779128164577,
+          0.0541080942953675
+        ],
+        "wins": 106,
+        "losses": 79,
+        "neutral_changes": 2,
+        "hit_counts": {
+          "1": 248,
+          "5": 376,
+          "25": 439,
+          "40": 445
+        },
+        "gained_25": 10,
+        "lost_25": 11,
+        "answer_rank_changed": 187
+      },
+      "fpnet_only": {
+        "mrr": 0.44507278081141727,
+        "delta": -0.13380392779817063,
+        "ci95": [
+          -0.1703518859577479,
+          -0.09621825598073425
+        ],
+        "wins": 100,
+        "losses": 226,
+        "neutral_changes": 1,
+        "hit_counts": {
+          "1": 153,
+          "5": 311,
+          "25": 418,
+          "40": 422
+        },
+        "gained_25": 18,
+        "lost_25": 40,
+        "answer_rank_changed": 327
+      },
+      "distinct": {
+        "mrr": 0.5785091779518398,
+        "delta": -0.0003675306577480489,
+        "ci95": [
+          -0.004513195512820513,
+          0.0020356165507833105
+        ],
+        "wins": 8,
+        "losses": 1,
+        "neutral_changes": 5,
+        "hit_counts": {
+          "1": 222,
+          "5": 370,
+          "25": 446,
+          "40": 453
+        },
+        "gained_25": 6,
+        "lost_25": 0,
+        "answer_rank_changed": 14
+      },
+      "mass_graph": {
+        "mrr": 0.6935493431405195,
+        "delta": 0.11467263453093177,
+        "ci95": [
+          0.09406896409618933,
+          0.1351197838527142
+        ],
+        "wins": 156,
+        "losses": 5,
+        "neutral_changes": 0,
+        "hit_counts": {
+          "1": 295,
+          "5": 408,
+          "25": 443,
+          "40": 443
+        },
+        "gained_25": 3,
+        "lost_25": 0,
+        "answer_rank_changed": 161
+      },
+      "distinct_graph": {
+        "mrr": 0.7043800568712334,
+        "delta": 0.12550334826164547,
+        "ci95": [
+          0.10429992256187225,
+          0.1463091936643078
+        ],
+        "wins": 168,
+        "losses": 6,
+        "neutral_changes": 1,
+        "hit_counts": {
+          "1": 301,
+          "5": 413,
+          "25": 452,
+          "40": 453
+        },
+        "gained_25": 12,
+        "lost_25": 0,
+        "answer_rank_changed": 175
+      },
+      "rank2_rescue": {
+        "fpnet_only": {
+          "anchor_mrr": 0.44507278081141727,
+          "mrr": 0.44807278081141727,
+          "delta": 0.003,
+          "ci95": [
+            0.0,
+            0.007
+          ],
+          "changed": 3,
+          "wins": 3,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "primary": {
+          "anchor_mrr": 0.578876708609588,
+          "mrr": 0.578876708609588,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 0
+        },
+        "external": {
+          "anchor_mrr": 0.0,
+          "mrr": 0.068,
+          "delta": 0.068,
+          "ci95": [
+            0.053975,
+            0.083
+          ],
+          "changed": 73,
+          "wins": 68,
+          "losses": 0,
+          "neutral_changes": 5
+        },
+        "closed": {
+          "anchor_mrr": 0.8586146764346764,
+          "mrr": 0.8586146764346764,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "changed": 5,
+          "wins": 0,
+          "losses": 0,
+          "neutral_changes": 5
+        }
+      },
+      "graph_challenge": {
+        "fpnet_only": {
+          "anchor_mrr": 0.44507278081141727,
+          "mrr": 0.516968307506944,
+          "delta": 0.0718955266955267,
+          "ci95": [
+            0.052877880591630594,
+            0.09266071428571428
+          ],
+          "changed": 47,
+          "wins": 46,
+          "losses": 0,
+          "neutral_changes": 1
+        },
+        "primary": {
+          "anchor_mrr": 0.578876708609588,
+          "mrr": 0.6326316907619385,
+          "delta": 0.053754982152350576,
+          "ci95": [
+            0.038032119503303714,
+            0.0695794717855244
+          ],
+          "changed": 45,
+          "wins": 42,
+          "losses": 0,
+          "neutral_changes": 3
+        },
+        "external": {
+          "anchor_mrr": 0.0,
+          "mrr": 0.098,
+          "delta": 0.098,
+          "ci95": [
+            0.074,
+            0.12404999999999973
+          ],
+          "changed": 52,
+          "wins": 49,
+          "losses": 0,
+          "neutral_changes": 3
+        },
+        "closed": {
+          "anchor_mrr": 0.8586146764346764,
+          "mrr": 0.8676146764346764,
+          "delta": 0.009,
+          "ci95": [
+            0.002333333333333333,
+            0.016333333333333335
+          ],
+          "changed": 13,
+          "wins": 10,
+          "losses": 3,
+          "neutral_changes": 0
+        }
+      }
+    }
+  },
+  "eligible_for_submission": false,
+  "limitations": [
+    "No labeled post-Neon17 lists. PubChem is evaluated separately from the local catalog.",
+    "External pool excludes fold-0 train-only structures. Closed is ranking-only.",
+    "No library shield simulated; no extrapolation to Kaggle scores.",
+    "PubChem uses held-out four-way logits and canonicalized shortlists, not the complete submission pipeline. Raw index hits use original keys."
+  ]
+}
