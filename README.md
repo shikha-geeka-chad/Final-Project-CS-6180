@@ -1,6 +1,10 @@
 # Naming a molecule from its mass spectrum
 
-CASMI 2026 write-up. The graded report is [`report/report.pdf`](report/report.pdf).
+CS6180 Final Project. Problem: Enveda CASMI 2026 — Molecule ID From Mass Spectra.
+
+Shikha Sen, Steve George, Tridev Prabhu.
+
+The graded report is [`report/report.pdf`](report/report.pdf).
 
 The task is to rank 25 candidate structures for each tandem mass spectrum. The score is MRR@25 after stereochemistry is removed and the tautomer is canonicalized. The headline result is a private MRR of **0.398**, against a baseline of **0.364**. The gain comes from searching a 106-million-structure bank for molecules the frozen top 25 had missed. Blends that only re-sorted that frozen list did not raise the private score. Those runs are reported in the PDF.
 
